@@ -1,26 +1,98 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f7f6f4;
+  --foreground: #1a1f1e;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+  --border: #e2e0dc;
+  --border-subtle: #eceae6;
+  --muted: #6b7280;
+  --muted-foreground: #4b5563;
+  --accent: #0d9488;
+  --accent-foreground: #ffffff;
+  --accent-subtle: #ccfbf1;
+  --warning: #d97706;
+  --warning-subtle: #fef3c7;
+  --danger: #dc2626;
+  --danger-subtle: #fee2e2;
+  --ai: #6366f1;
+  --ai-subtle: #eef2ff;
+  --sidebar: #fafaf9;
+  --rail: #fafaf9;
+}
+
+.dark {
+  --background: #0f1211;
+  --foreground: #e8eae9;
+  --surface: #1a1f1e;
+  --surface-elevated: #222827;
+  --border: #2d3533;
+  --border-subtle: #252b2a;
+  --muted: #9ca3af;
+  --muted-foreground: #d1d5db;
+  --accent: #2dd4bf;
+  --accent-foreground: #0f1211;
+  --accent-subtle: #134e4a;
+  --warning: #fbbf24;
+  --warning-subtle: #451a03;
+  --danger: #f87171;
+  --danger-subtle: #450a0a;
+  --ai: #818cf8;
+  --ai-subtle: #1e1b4b;
+  --sidebar: #141817;
+  --rail: #141817;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-border: var(--border);
+  --color-border-subtle: var(--border-subtle);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-subtle: var(--accent-subtle);
+  --color-warning: var(--warning);
+  --color-warning-subtle: var(--warning-subtle);
+  --color-danger: var(--danger);
+  --color-danger-subtle: var(--danger-subtle);
+  --color-ai: var(--ai);
+  --color-ai-subtle: var(--ai-subtle);
+  --color-sidebar: var(--sidebar);
+  --color-rail: var(--rail);
+  --font-sans: var(--font-ibm-plex);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-ibm-plex), system-ui, sans-serif;
+  min-height: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
 }

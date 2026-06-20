@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Continuity Inbox
 
-## Getting Started
+A hackathon-ready clinical workflow demo that turns fragmented patient messages, chart history, and pre-visit signals into a single actionable flow.
 
-First, run the development server:
+## Features
+
+- **Smart Inbox** — Priority-ranked messages with AI rationale, filters, and one-click convert-to-prep
+- **Pre-Visit Prep** — Agenda predictor, prep packet, care gaps, and support staff checklist
+- **Visit Workspace** — Story ribbon, buried specialist note surfacing, guideline nudges
+- **Trust Layer** — Persistent audit rail, sign-off checklist, diff log, and AI event replay
+
+## Demo patients
+
+1. **Maria Santos** (hero) — Diabetes + hypertension, overdue A1c, buried endocrinology note
+2. **James Whitfield** — Heart failure, recent admission, pending BNP
+3. **Elena Park** — Depression + chronic pain, caregiver concern
+
+## Quick start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) — redirects to `/inbox`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Demo script
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Open inbox → see automatic priority ranking with rationale
+2. Click **Convert to prep** on Maria Santos (top urgent item)
+3. Review agenda predictor, prep packet, and staff checklist
+4. Approve/reject sign-off items in the trust panel (right rail)
+5. Enter visit workspace → walk the story ribbon
+6. Reveal the hidden endocrinology note and review the ADA guideline nudge
+7. Open Audit page → approve/reject items and watch the diff log update
 
-## Learn More
+## Tech stack
 
-To learn more about Next.js, take a look at the following resources:
+- Next.js 16 (App Router) + TypeScript
+- Tailwind CSS v4
+- Zustand (state + audit store)
+- Deterministic mock data (no live EHR or LLM required)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Routes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `/inbox`
+- `/patient/:id/prep`
+- `/patient/:id/visit`
+- `/patient/:id/audit`
