@@ -1,0 +1,2931 @@
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[0].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[1].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[2].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[3].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[4].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[5].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[6].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[7].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[8].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[9].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[10].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[11].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[12].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[13].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page1[14].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page2[0].ValidatePrint_EN[0]
+FieldNameAlt: Validate and Print 
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].#pageSet[0].Page2[0].ClearData_EN[0]
+FieldNameAlt: Clear Data
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_FirstName[0]
+FieldNameAlt: Person with the disability. First name.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_LastName[0]
+FieldNameAlt: Person with the disability. Last name.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_SINComb[0].PartA_Q1_SIN[0]
+FieldNameAlt: Person with the disability. Social insurance number, 9 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 9
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_Mailing[0]
+FieldNameAlt: Person with the disability. Mailing address.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_City[0]
+FieldNameAlt: Person with the disability. City.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Choice
+FieldName: form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_Prov[0]
+FieldNameAlt: Person with the disability. Province or territory. Select the province or territory from the drop down menu.
+FieldFlags: 67239936
+FieldValue: 
+FieldJustification: Left
+FieldStateOption:  
+FieldStateOptionDisplay:  
+FieldStateOption: AB
+FieldStateOptionDisplay: Alberta
+FieldStateOption: BC
+FieldStateOptionDisplay: British Columbia
+FieldStateOption: MB
+FieldStateOptionDisplay: Manitoba
+FieldStateOption: NB
+FieldStateOptionDisplay: New Brunswick
+FieldStateOption: NL
+FieldStateOptionDisplay: Newfoundland and Labrador
+FieldStateOption: NT
+FieldStateOptionDisplay: Northwest Territories
+FieldStateOption: NS
+FieldStateOptionDisplay: Nova Scotia
+FieldStateOption: NU
+FieldStateOptionDisplay: Nunavut
+FieldStateOption: ON
+FieldStateOptionDisplay: Ontario
+FieldStateOption: PE
+FieldStateOptionDisplay: Prince Edward Island
+FieldStateOption: QC
+FieldStateOptionDisplay: Quebec
+FieldStateOption: SK
+FieldStateOptionDisplay: Saskatchewan
+FieldStateOption: YT
+FieldStateOptionDisplay: Yukon
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_PostalComb[0].PartA_Q1_Postal[0]
+FieldNameAlt: Person with the disability. Postal code, 6 characters.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 6
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_DOBComb[0].PartA_Q1_DOB[0]
+FieldNameAlt: Person with the disability. Date of birth. Year, 4 digits. Month, 2 digits. Day, 2 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q2_sf[0].PartAQ2Other_sf[0].PartA_Q2_FirstName[0]
+FieldNameAlt: Person intending to claim the disability amount. First name.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q2_sf[0].PartAQ2Other_sf[0].PartA_Q2_LastName[0]
+FieldNameAlt: Person intending to claim the disability amount. Last name.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Choice
+FieldName: form1[0].Page1_PartA1[0].PartA_Q2_sf[0].PartAQ2Other_sf[0].PartA_Q2_Relation[0]
+FieldNameAlt: Person intending to claim the disability amount. Relationship. Select the relationship from the drop down menu.
+FieldFlags: 67239936
+FieldValue: 
+FieldJustification: Left
+FieldStateOption:  
+FieldStateOptionDisplay:  
+FieldStateOption: AB
+FieldStateOptionDisplay: Spouse
+FieldStateOption: BC
+FieldStateOptionDisplay: Common-law partner
+FieldStateOption: MB
+FieldStateOptionDisplay: Parent
+FieldStateOption: NB
+FieldStateOptionDisplay: Grandparent
+FieldStateOption: NL
+FieldStateOptionDisplay: Child
+FieldStateOption: NT
+FieldStateOptionDisplay: Grandchild
+FieldStateOption: NS
+FieldStateOptionDisplay: Brother
+FieldStateOption: NU
+FieldStateOptionDisplay: Sister
+FieldStateOption: ON
+FieldStateOptionDisplay: Uncle
+FieldStateOption: PE
+FieldStateOptionDisplay: Aunt
+FieldStateOption: QC
+FieldStateOptionDisplay: Nephew
+FieldStateOption: SK
+FieldStateOptionDisplay: Niece
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q2_sf[0].PartAQ2Other_sf[0].PartA_Q2_SINComb[0].PartA_Q2_SIN[0]
+FieldNameAlt: Person intending to claim the disability amount. Social insurance number, 9 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 9
+---
+FieldType: Button
+FieldName: form1[0].Page1_PartA1[0].PartA_Q2_sf[0].PartAQ2Other_sf[0].PartA_Q2_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page1_PartA1[0].PartA_Q2_sf[0].PartAQ2Other_sf[0].PartA_Q2_BasicCheck1[0]
+FieldNameAlt: Indicate which of the basic necessities of life have been regularly and consistently provided to the person with the disability. Food.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q2_sf[0].PartAQ2Other_sf[0].PartA_Q2_Basic1[0]
+FieldNameAlt: Food. Indicate which of the basic necessities of life have been regularly and consistently provided to the person with the disability, and the years for which it was provided.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page1_PartA1[0].PartA_Q2_sf[0].PartAQ2Other_sf[0].PartA_Q2_BasicCheck2[0]
+FieldNameAlt: Shelter.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q2_sf[0].PartAQ2Other_sf[0].PartA_Q2_Basic2[0]
+FieldNameAlt: Shelter. Indicate which of the basic necessities of life have been regularly and consistently provided to the person with the disability, and the years for which it was provided.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page1_PartA1[0].PartA_Q2_sf[0].PartAQ2Other_sf[0].PartA_Q2_BasicCheck3[0]
+FieldNameAlt: Clothing.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q2_sf[0].PartAQ2Other_sf[0].PartA_Q2_Basic3[0]
+FieldNameAlt: Clothing. Indicate which of the basic necessities of life have been regularly and consistently provided to the person with the disability, and the years for which it was provided.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page1_PartA1[0].PartA_Q2_sf[0].PartAQ2Other_sf[0].Details_sf[0].PartA_Q2_detailsbox[0].PartA_Q2_details[0]
+FieldNameAlt: Provide details regarding the support you provide to the person with the disability, regularity of the support, proof of dependency, if the person lives with you, etc.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page2_PartA2[0].PartA_Q3_sf[0].PartA_Q3_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page2_PartA2[0].PartA_Q3_sf[0].PartA_Q3_RadioButtonList2[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page2_PartA2[0].PartA_Q3_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page2_PartA2[0].PartA_Q4_sf[0].PartA_Q4_TelephoneNumber[0]
+FieldNameAlt: Telephone number, 10 digits.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page2_PartA2[0].PartA_Q4_sf[0].PartA_Q4_Date_Comb[0].PartA_Q4_Date[0]
+FieldNameAlt: Signature date. Year, 4 digits. Month, 2 digits. Day, 2 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: form1[0].Page4_Vision[0].PatientName[0]
+FieldNameAlt: Vision. Patient's name.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page4_Vision[0].Initial_sf[0].Vision_Doctor[0]
+FieldNameAlt: Vision. If your patient has an impairment in vision, initial your professional designation and complete this section. Medical doctor.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page4_Vision[0].Initial_sf[0].Vision_Nurse[0]
+FieldNameAlt: Vision. If your patient has an impairment in vision, initial your professional designation and complete this section. Nurse practitioner.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page4_Vision[0].Initial_sf[0].Vision_Opto[0]
+FieldNameAlt: Vision. If your patient has an impairment in vision, initial your professional designation and complete this section. Optometrist.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q1_sf[0].Details_sf[0].Vision_Q1_details[0]
+FieldNameAlt: List any medical conditions or diagnoses that impair your patient's ability to see, and provide the year of diagnosis, if available.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Left_sf[0].Measure_sf[0].Vision_Q2_Measure_LeftCheckBox1[0]
+FieldNameAlt: Left eye after correction. Measurable on the Snellen chart. Provide acuity. Example: 20/200, 6/60.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Left_sf[0].Measure_sf[0].Acuity_sf[0].Vision_Q2_Left_Numeric1[0]
+FieldNameAlt: Left eye after correction. Measurable on the Snellen chart. First digits.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Right
+---
+FieldType: Text
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Left_sf[0].Measure_sf[0].Acuity_sf[0].Vision_Q2_Left_Numeric2[0]
+FieldNameAlt: Left eye after correction. Measurable on the Snellen chart. Last digits.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Left_sf[0].Measure_sf[0].Vision_Q2_Measure_LeftCheckBox2[0]
+FieldNameAlt: Left eye after correction. Count fingers, CF.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Left_sf[0].Measure_sf[0].Vision_Q2_Measure_LeftCheckBox3[0]
+FieldNameAlt: Left eye after correction. No light perception, NLP.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Left_sf[0].Measure_sf[0].Vision_Q2_Measure_LeftCheckBox4[0]
+FieldNameAlt: Left eye after correction. Light perception, LP.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Left_sf[0].Measure_sf[0].Vision_Q2_Measure_LeftCheckBox5[0]
+FieldNameAlt: Left eye after correction. Hand motion, HM.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Left_sf[0].Vision_Q2_Left_Numeric3[0]
+FieldNameAlt: Left eye after correction. Field of vision, provide greatest diameter. Degrees.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Right_sf[0].Measure_sf[0].Vision_Q2_Measure_RightCheckBox1[0]
+FieldNameAlt: Right eye after correction. Measurable on the Snellen chart. Provide acuity. Example: 20/200, 6/60.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Right_sf[0].Measure_sf[0].Acuity_sf[0].Vision_Q2_Right_Numeric1[0]
+FieldNameAlt: Right eye after correction. Measurable on the Snellen chart. First digits.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Right
+---
+FieldType: Text
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Right_sf[0].Measure_sf[0].Acuity_sf[0].Vision_Q2_Right_Numeric2[0]
+FieldNameAlt: Right eye after correction. Measurable on the Snellen chart. Last digits.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Right_sf[0].Measure_sf[0].Vision_Q2_Measure_RightCheckBox2[0]
+FieldNameAlt: Right eye after correction. Count fingers, CF.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Right_sf[0].Measure_sf[0].Vision_Q2_Measure_RightCheckBox3[0]
+FieldNameAlt: Right eye after correction. No light perception, NLP.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Right_sf[0].Measure_sf[0].Vision_Q2_Measure_RightCheckBox4[0]
+FieldNameAlt: Right eye after correction. Light perception, LP.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Right_sf[0].Measure_sf[0].Vision_Q1_Measure_RightCheckBox5[0]
+FieldNameAlt: Right eye after correction. Hand motion, HM.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q2_sf[0].Eyes_sf[0].Right_sf[0].Vision_Q2_Right_Numeric3[0]
+FieldNameAlt: Right eye after correction. Field of vision, provide greatest diameter. Degrees.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q3_sf[0].Vision_Q3_RadioButtonList[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q3_sf[0].Footnote[0]
+FieldNameAlt: Footnote
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q4_sf[0].Year_sf[0].Vision_Q4_Year1[0]
+FieldNameAlt: Provide the year that your patient became impaired based on your previous answers. Year 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q5_sf[0].Vision_Q5_RadioButtonList[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q5_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q6_sf[0].VisionQ6_checkbox_sf[0].VisionQ6_check1[0]
+FieldNameAlt: Has your patient’s impairment in vision improved or is it likely to improve to such an extent that they would no longer be impaired? Yes.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q6_sf[0].VisionQ6_checkbox_sf[0].Year_sf[0].Vision_Q6_Year[0]
+FieldNameAlt: Has the patient’s impairment in vision improved or is it likely to improve to such an extent that they would no longer be impaired? Yes. Provide the year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q6_sf[0].VisionQ6_checkbox_sf[0].VisionQ6_check1[1]
+FieldNameAlt: Has the patient’s impairment in vision improved or is it likely to improve to such an extent that they would no longer be impaired? No.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page4_Vision[0].Vision_sf[0].Vision_Q6_sf[0].VisionQ6_checkbox_sf[0].VisionQ6_check1[2]
+FieldNameAlt: Has the patient’s impairment in vision improved or is it likely to improve to such an extent that they would no longer be impaired? Unsure.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page5_Speaking[0].PatientName[0]
+FieldNameAlt: Speaking. Patient's name.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page5_Speaking[0].Initial_sf[0].Speaking_Doctor[0]
+FieldNameAlt: Speaking. If your patient has an impairment in speaking, initial your professional designation and complete this section. Medical doctor.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page5_Speaking[0].Initial_sf[0].Speaking_Nurse[0]
+FieldNameAlt: Speaking. If your patient has an impairment in speaking, initial your professional designation and complete this section. Nurse practitioner.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page5_Speaking[0].Initial_sf[0].Speaking_Patho[0]
+FieldNameAlt: Speaking. If your patient has an impairment in speaking, initial your professional designation and complete this section. Speech-language pathologist.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q1_sf[0].Details_sf[0].SpeakingQ1[0].Speaking_Q1_details[0]
+FieldNameAlt: List any medical conditions or diagnoses that impair your patient's ability to speak, so as to be understood by a familiar person in a quiet setting, and provide the year of the diagnosis, if available.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q2_sf[0].Speaking_Q2_RadioButtonList[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q3_sf[0].Details_sf[0].SpeakingQ3[0].Speaking_Q3_details[0]
+FieldNameAlt: Describe if your patient uses any devices or therapy to help manage their impairment in speaking, for example, voice amplifier, behaviour therapy.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q4_sf[0].Q4Details_sf[0].Q4[0].Speaking_Q4_details[0]
+FieldNameAlt: Provide examples that describe how your patient's ability to speak, so as to be understood by a familiar person in a quiet setting, is impaired even with appropriate therapy, medication, and devices. This is mandatory. For example, they require repetition to be understood, have difficulty with articulation, require more time for word retrieval or to respond to verbal information, experience mutism, or use sign language as their primary means of communicating.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q5_sf[0].Speaking_Q5_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q5_sf[0].Footnote[0]
+FieldNameAlt: Footnote
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q6_sf[0].Speaking_Q6_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q6_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q7_sf[0].Year_sf[0].Year[0]
+FieldNameAlt: Provide the year when your patient became impaired based on your previous answers. Year 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q8_sf[0].Speaking_Q8_RadioButtonList[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q8_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q9_sf[0].Speaking_Q9_checkbox_sf[0].Speaking_Q9_check1[0]
+FieldNameAlt: Has your patient’s impairment in speaking improved or is it likely to improve to such an extent that they would no longer be impaired? Yes.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q9_sf[0].Speaking_Q9_checkbox_sf[0].Year_sf[0].Year[0]
+FieldNameAlt: Has your patient’s impairment in speaking improved or is it likely to improve to such an extent that they would no longer be impaired? Yes. Provide year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q9_sf[0].Speaking_Q9_checkbox_sf[0].Speaking_Q9_check1[1]
+FieldNameAlt: Has your patient’s impairment in speaking improved or is it likely to improve to such an extent that they would no longer be impaired? No.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page5_Speaking[0].Speaking_sf[0].Speaking_Q9_sf[0].Speaking_Q9_checkbox_sf[0].Speaking_Q9_check1[2]
+FieldNameAlt: Has your patient’s impairment in speaking improved or is it likely to improve to such an extent that they would no longer be impaired? Unsure.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page6_Hearing[0].PatientName[0]
+FieldNameAlt: Hearing. Patient's name.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page6_Hearing[0].Initial_sf[0].Hearing_Doctor[0]
+FieldNameAlt: Hearing. If your patient has an impairment in hearing, initial your professional designation and complete this section. Medical doctor.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page6_Hearing[0].Initial_sf[0].Hearing_Nurse[0]
+FieldNameAlt: Hearing. If your patient has an impairment in hearing, initial your professional designation and complete this section. Nurse practitioner.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page6_Hearing[0].Initial_sf[0].Hearing_Audio[0]
+FieldNameAlt: Hearing. If your patient has an impairment in hearing, initial your professional designation and complete this section. Audiologist.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q1_sf[0].Details_sf[0].HearingQ1[0].Hearing_Q1_details[0]
+FieldNameAlt: List any medical conditions or diagnoses that impair your patient's ability to hear so as to understand a familiar person in a quiet setting, and provide the year of the diagnosis, if available.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Choice
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q2_sf[0].Hearing_Q2_Left_Drop[0]
+FieldNameAlt: Indicate the level that best describes your patient’s loss in each ear. Left ear. Select your option from the drop down menu.
+FieldFlags: 67239936
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 8
+FieldStateOptionDisplay:  
+FieldStateOption: 1
+FieldStateOptionDisplay: normal: 0-25dB
+FieldStateOption: 2
+FieldStateOptionDisplay: mild: 26-40dB
+FieldStateOption: 3
+FieldStateOptionDisplay: moderate: 41-55dB
+FieldStateOption: 4
+FieldStateOptionDisplay: moderate-to-severe: 56-70dB
+FieldStateOption: 5
+FieldStateOptionDisplay: severe: 71-90dB
+FieldStateOption: 6
+FieldStateOptionDisplay: profound: 91dB+
+FieldStateOption: 7
+FieldStateOptionDisplay: unknown
+---
+FieldType: Choice
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q2_sf[0].Hearing_Q2_Right_Drop[0]
+FieldNameAlt: Indicate the level that best describes your patient's hearing loss in each ear. Right ear. Select your option from the drop down menu.
+FieldFlags: 67239936
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 8
+FieldStateOptionDisplay:  
+FieldStateOption: 1
+FieldStateOptionDisplay: normal: 0-25dB
+FieldStateOption: 2
+FieldStateOptionDisplay: mild: 26-40dB
+FieldStateOption: 3
+FieldStateOptionDisplay: moderate: 41-55dB
+FieldStateOption: 4
+FieldStateOptionDisplay: moderate-to-severe: 56-70dB
+FieldStateOption: 5
+FieldStateOptionDisplay: severe: 71-90dB
+FieldStateOption: 6
+FieldStateOptionDisplay: profound: 91dB+
+FieldStateOption: 7
+FieldStateOptionDisplay: unknown
+---
+FieldType: Text
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q3_sf[0].Q3_Details_sf[0].Q3[0].Hearing_Q3_details[0]
+FieldNameAlt: Describe if your patient uses any devices or therapy to help manage their impairment in hearing, for example, cochlear implant, hearing aid.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q4_sf[0].HearingQ4_Details_sf[0].Q4[0].Hearing_Q4_details[0]
+FieldNameAlt: Provide examples that describe how your patient's ability to hear a familiar person in a quiet setting is impaired despite the use of appropriate therapy, medication, and devices. This is mandatory. For example, they require repetition when listening to others, have poor word discrimination, or need to use lip-reading or sign-language to understand verbal communication.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q5_sf[0].Hearing_Q5_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q5_sf[0].Footnote[0]
+FieldNameAlt: Footnote
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q6_sf[0].Hearing_Q6_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q6_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q7_sf[0].Year_sf[0].Year[0]
+FieldNameAlt: Provide the year when your patient became impaired based on your previous answers. Year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q8_sf[0].Hearing_Q8_RadioButtonList[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q8_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q9_sf[0].Hearing_Q9_checkbox[0].HearingQ9_check1[0]
+FieldNameAlt: Has your patient’s impairment in hearing improved or is it likely to improve to such an extent that they would no longer be impaired? Yes.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q9_sf[0].Hearing_Q9_checkbox[0].Year_sf[0].Hearing_Q9_Year[0]
+FieldNameAlt: Has your patient’s impairment in hearing improved or is it likely to improve to such an extent that they would no longer be impaired? Yes. Provide year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q9_sf[0].Hearing_Q9_checkbox[0].HearingQ9_check1[1]
+FieldNameAlt: Has your patient’s impairment in hearing improved or is it likely to improve to such an extent that they would no longer be impaired? No.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page6_Hearing[0].Hearing_sf[0].Hearing_Q9_sf[0].Hearing_Q9_checkbox[0].HearingQ9_check1[2]
+FieldNameAlt: Has your patient’s impairment in hearing improved or is it likely to improve to such an extent that they would no longer be impaired? Unsure.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page7_Walking[0].PatientName[0]
+FieldNameAlt: Walking. Patient's name.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page7_Walking[0].Initial_sf[0].Walking_Doctor[0]
+FieldNameAlt: Walking. If your patient has an impairment in walking, initial your professional designation and complete this section. Medical doctor.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page7_Walking[0].Initial_sf[0].Walking_Nurse[0]
+FieldNameAlt: Walking. If your patient has an impairment in walking, initial your professional designation and complete this section. Nurse practitioner.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page7_Walking[0].Initial_sf[0].Walking_Thera[0]
+FieldNameAlt: Walking. If your patient has an impairment in walking, initial your professional designation and complete this section. Occupational therapist.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page7_Walking[0].Initial_sf[0].Walking_Physio[0]
+FieldNameAlt: Walking. If your patient has an impairment in walking, initial your professional designation and complete this section. Physiotherapist.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q1_sf[0].Q1_Details_sf[0].Q1[0].Walking_Q1_details[0]
+FieldNameAlt: List any medical conditions or diagnoses that impair your patient's ability to walk, and provide the year of the diagnosis, if available.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q2_sf[0].Walking_Q2_RadioButtonList[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q3_sf[0].Q3_Details_sf[0].Q3[0].Walking_Q3_details[0]
+FieldNameAlt: Describe if your patient uses any devices or therapy to help manage their impairment in walking, for example, cane, occupational therapy.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q4_sf[0].Q4_Details_sf[0].Q4[0].Walking_Q4_details[0]
+FieldNameAlt: Provide examples that describe how your patient's ability to walk, for example, a short distance such as 100 metres, is impaired despite the use of appropriate therapy, medication, and devices. This is mandatory. For example, they need assistance when they walk, they have impaired balance, or as a result of pain or shortness of breath they require frequent breaks when walking. 
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q5_sf[0].Walking_Q5_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q5_sf[0].Footnote[0]
+FieldNameAlt: Footnote
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q6_sf[0].Walking_Q6_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q6_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q7_sf[0].Year_sf[0].Year[0]
+FieldNameAlt: Provide the year when your patient became impaired based on your previous answers. Year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q8_sf[0].Walking_Q8_RadioButtonList[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q8_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q9_sf[0].Walking_Q9_checkbox_sf[0].WalkingQ9_check1[0]
+FieldNameAlt: Has your patient’s impairment in walking improved or is it likely to improve to such an extent that they would no longer be impaired? Yes. 
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q9_sf[0].Walking_Q9_checkbox_sf[0].Year_sf[0].Walking_Q9_Year[0]
+FieldNameAlt: Has your patient’s impairment in walking improved or is it likely to improve to such an extent that they would no longer be impaired? Yes. Provide year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q9_sf[0].Walking_Q9_checkbox_sf[0].WalkingQ9_check1[1]
+FieldNameAlt: Has your patient’s impairment in walking improved or is it likely to improve to such an extent that they would no longer be impaired? No.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q9_sf[0].Walking_Q9_checkbox_sf[0].WalkingQ9_check1[2]
+FieldNameAlt: Has your patient’s impairment in walking improved or is it likely to improve to such an extent that they would no longer be impaired? Unsure.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page8_Eliminating[0].PatientName[0]
+FieldNameAlt: Eliminating. Patient's name.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page8_Eliminating[0].Initial_sf[0].Eliminating_Doctor[0]
+FieldNameAlt: If your patient has an impairment in eliminating, initial your professional designation and complete this section. Medical doctor.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page8_Eliminating[0].Initial_sf[0].Eliminating_Nurse[0]
+FieldNameAlt: If your patient has an impairment in eliminating, initial your professional designation and complete this section. Nurse practitioner.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q1_sf[0].Q1_Details_sf[0].Q1[0].Eliminating_Q1_details[0]
+FieldNameAlt: List any medical conditions or diagnoses that impair your patient's ability to personally manage bowel or bladder functions, and provide the year of the diagnosis, if available.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q2_sf[0].Eliminating_Q2_RadioButtonList[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q3_sf[0].Q3_Details_sf[0].Q3[0].Eliminating_Q3_details[0]
+FieldNameAlt: Describe if your patient uses any devices or therapy to help manage their impairment in bowel or bladder functions, for example, ostomy, biological therapy.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q4_sf[0].Q4_Details_sf[0].Q4[0].Eliminating_Q4_details[0]
+FieldNameAlt: Provide examples that describe how your patient's ability to personally manage bowel or bladder functions is impaired, despite the use of appropriate therapy, medication, and devices. This is mandatory. For example, they require assistance from another person, they rely on enemas due to chronic constipation, they wear incontinence briefs to manage fecal or urinary incontinence, or they require intermittent catheterization.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q5_sf[0].Eliminating_Q5_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q5_sf[0].Footnote[0]
+FieldNameAlt: Footnote
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q6_sf[0].Eliminating_Q6_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q6_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].EliminatingQ7_sf[0].Year_sf[0].Year[0]
+FieldNameAlt: Provide the year when your patient became impaired based on your previous answers. Year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q8_sf[0].Eliminating_Q8_RadioButtonList[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q8_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q9_sf[0].Eliminating_Q9_checkbox_sf[0].EliminatingQ9_check1[0]
+FieldNameAlt: Has your patient’s impairment in bowel or bladder functions improved or is it likely to improve to such an extent that they would no longer be impaired? Yes.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q9_sf[0].Eliminating_Q9_checkbox_sf[0].Year_sf[0].Eliminating_Q9_Year[0]
+FieldNameAlt: Has your patient’s impairment in bowel or bladder functions improved or is it likely to improve to such an extent that they would no longer be impaired? Yes. Provide year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q9_sf[0].Eliminating_Q9_checkbox_sf[0].EliminatingQ9_check1[1]
+FieldNameAlt: Has your patient’s impairment in bowel or bladder functions improved or is it likely to improve to such an extent that they would no longer be impaired? No.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page8_Eliminating[0].Eliminating_sf[0].Eliminating_Q9_sf[0].Eliminating_Q9_checkbox_sf[0].EliminatingQ9_check1[2]
+FieldNameAlt: Has your patient’s impairment in bowel or bladder functions improved or is it likely to improve to such an extent that they would no longer be impaired? Unsure.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page9_Feeding[0].PatientName[0]
+FieldNameAlt: Feeding. Patient's name.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page9_Feeding[0].Feeding_Doctor[0]
+FieldNameAlt: Feeding. If your patient has an impairment in feeding, initial your professional designation and complete this section. Medical doctor.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page9_Feeding[0].Feeding_Nurse[0]
+FieldNameAlt: Feeding. If your patient has an impairment in feeding, initial your professional designation and complete this section. Nurse practitioner.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page9_Feeding[0].Feeding_Thera[0]
+FieldNameAlt: Feeding. If your patient has an impairment in feeding, initial your professional designation and complete this section. Occupational therapist.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q1_sf[0].Q1_Details_sf[0].Q1[0].Feeding_Q1_details[0]
+FieldNameAlt: List any medical conditions or diagnoses that impair your patient's ability to feed themselves, and provide the year of the diagnosis, if available.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q2_sf[0].Feeding_Q2_RadioButtonList[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q3_sf[0].Q3_Details_sf[0].Q3[0].Feeding_Q3_details[0]
+FieldNameAlt: Describe if your patient uses any devices or therapy to help manage their impairment in feeding themselves, for example, assistive utensils, occupational therapy.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q4_sf[0].Q4_details_sf[0].Q4[0].Feeding_Q4_details[0]
+FieldNameAlt: Provide examples that describe how your patient's ability to feed themselves is impaired, despite the use of appropriate therapy, medication, and devices. This is mandatory. Feeding oneself includes preparing food, except when the time spent preparing food is related to a dietary restriction or regime. It does not include identifying, finding, shopping for, or obtaining food. For example, they cannot hold utensils, they rely exclusively on tube feeding, or they require assistance from someone else to prepare their meals or feed themselves.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q5_sf[0].Feeding_Q5_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q5_sf[0].Footnote[0]
+FieldNameAlt: Footnote
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q6_sf[0].Feeding_Q6_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q6_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q7_sf[0].Year_sf[0].Year[0]
+FieldNameAlt: Provide the year when your patient became impaired based on your previous answers. Year 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q8_sf[0].Feeding_Q8_RadioButtonList[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q8_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q9_sf[0].Feeding_Q9_checkbox_sf[0].FeedingQ9_check1[0]
+FieldNameAlt: Has your patient’s impairment in feeding themselves improved or is it likely to improve to such an extent that they would no longer be impaired? Yes.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q9_sf[0].Feeding_Q9_checkbox_sf[0].Year_sf[0].Feeding_Q9_Year[0]
+FieldNameAlt: Has your patient’s impairment in feeding themselves improved or is it likely to improve to such an extent that they would no longer be impaired? Yes. Provide year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q9_sf[0].Feeding_Q9_checkbox_sf[0].FeedingQ9_check1[1]
+FieldNameAlt: Has your patient’s impairment in feeding themselves improved or is it likely to improve to such an extent that they would no longer be impaired? No.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page9_Feeding[0].Feeding_sf[0].Feeding_Q9_sf[0].Feeding_Q9_checkbox_sf[0].FeedingQ9_check1[2]
+FieldNameAlt: Has your patient’s impairment in feeding themselves improved or is it likely to improve to such an extent that they would no longer be impaired? Unsure.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page10_Dressing[0].PatientName[0]
+FieldNameAlt: Dressing. Patient's name.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page10_Dressing[0].Dressing_Doctor[0]
+FieldNameAlt: If your patient has an impairment in dressing, initial your professional designation and complete this section. Medical doctor. 
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page10_Dressing[0].Dressing_Nurse[0]
+FieldNameAlt: If your patient has an impairment in dressing, initial your professional designation and complete this section. Nurse practitioner.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page10_Dressing[0].Dressing_Thera[0]
+FieldNameAlt: If your patient has an impairment in dressing, initial your professional designation and complete this section. Occupational therapist.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q1_sf[0].Q1_Details_sf[0].Q1[0].Dressing_Q1_details[0]
+FieldNameAlt: List any medical conditions or diagnoses that impair your patient's ability to dress themselves, and provide the year of diagnosis, if available.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q2_sf[0].Dressing_Q2_RadioButtonList[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q3_sf[0].Q3_Details_sf[0].Q3[0].Dressing_Q3_details[0]
+FieldNameAlt: Describe if your patient uses any devices or therapy to help manage their impairment in dressing themselves, for example, button hook, occupational therapy.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q4_sf[0].Q4_details_sf[0].Q4[0].Dressing_Q4_details[0]
+FieldNameAlt: Provide examples that describe how your patient's ability to dress themselves is impaired, despite the use of appropriate therapy, medication, and devices. This is mandatory. Dressing oneself does not include identifying, shopping for, or obtaining clothing. For example, they experience pain in their upper extremities, they have a limited range of motion, or they require assistance from someone else to dress themselves.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q5_sf[0].Dressing_Q5_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q5_sf[0].Footnote[0]
+FieldNameAlt: Footnote
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q6_sf[0].Dressing_Q6_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q6_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q7_sf[0].Year_sf[0].Year[0]
+FieldNameAlt: Provide the year when your patient became impaired based on your previous answers. Year 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q8_sf[0].Dressing_Q8_RadioButtonList[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q8_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q9_sf[0].Dressing_Q9_checkbox_sf[0].Dressing_Q9_Check1[0]
+FieldNameAlt: Has your patient’s impairment in dressing themselves improved or is it likely to improve to such an extent that they would no longer be impaired? Yes.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q9_sf[0].Dressing_Q9_checkbox_sf[0].Year_sf[0].Dressing_Q9_Year[0]
+FieldNameAlt: Has your patient’s impairment in dressing themselves improved or is it likely to improve to such an extent that they would no longer be impaired? Yes. Provide year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q9_sf[0].Dressing_Q9_checkbox_sf[0].Dressing_Q9_Check1[1]
+FieldNameAlt: Has your patient’s impairment in dressing themselves improved or is it likely to improve to such an extent that they would no longer be impaired? No.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page10_Dressing[0].Dressing_sf[0].Dressing_Q9_sf[0].Dressing_Q9_checkbox_sf[0].Dressing_Q9_Check1[2]
+FieldNameAlt: Has your patient’s impairment in dressing themselves improved or is it likely to improve to such an extent that they would no longer be impaired? Unsure.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page11_Mental1[0].PatientName[0]
+FieldNameAlt: Mental functions necessary for everyday life. Patient's name. Instance 1.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page11_Mental1[0].Initial_sf[0].Mental1_Doctor[0]
+FieldNameAlt: If your patient has an impairment in mental functions necessary for everyday life, initial your professional designation and complete this section. Medical doctor.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page11_Mental1[0].Initial_sf[0].Mental1_Nurse[0]
+FieldNameAlt: If your patient has an impairment in mental functions necessary for everyday life, initial your professional designation and complete this section. Nurse practitioner.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page11_Mental1[0].Initial_sf[0].Mental1_Psycho[0]
+FieldNameAlt: If your patient has an impairment in mental functions necessary for everyday life, initial your professional designation and complete this section. Psychologist.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q1_sf[0].Q1_Details_sf[0].Q1[0].Mental1_Q1_details[0]
+FieldNameAlt: List any medical conditions or diagnoses that impair the patient's ability to perform mental functions necessary for everyday life and provide the year of diagnosis, if available.  
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q2_sf[0].Mental1_Q2_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q2_sf[0].Mental1_Q2_RadioButtonList2[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q2_sf[0].Mental1_Q2_RadioButtonList3[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: 4
+FieldStateOption: 5
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q3_sf[0].Designation_sf[0].Q3[0].Mental1_Q3_details[0]
+FieldNameAlt: Describe any devices or therapy your patient uses to help manage their impairment in mental functions necessary for everyday life, for example, memory aids, assistive technology, cognitive-behavioural therapy.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q4_sf[0].Mental1_Q4_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q4_sf[0].M1_Q4_Adult_sf[0].Adult_Check_sf[0].M1_Q4_A_Check1[0]
+FieldNameAlt: Select all types of support received by the adult. Assisted living or long term facility. 
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q4_sf[0].M1_Q4_Adult_sf[0].Adult_Check_sf[0].M1_Q4_A_Check2[0]
+FieldNameAlt: Community-based health services
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q4_sf[0].M1_Q4_Adult_sf[0].Adult_Check_sf[0].M1_Q4_A_Check3[0]
+FieldNameAlt: Hospitalization
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q4_sf[0].M1_Q4_Adult_sf[0].Adult_Check_sf[0].M1_Q4_A_Check4[0]
+FieldNameAlt: Support from family members
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q4_sf[0].M1_Q4_Child_sf[0].Child_Check_sf[0].M1_Q4_Child_Check1[0]
+FieldNameAlt: Select all types of support received by the child under 18. Adult supervision at home beyond an age-appropriate level.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q4_sf[0].M1_Q4_Child_sf[0].Child_Check_sf[0].M1_Q4_Child_Check2[0]
+FieldNameAlt: Select all types of support received by the child under 18. Additional support from educational staff at school. 
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page11_Mental1[0].Mental1_sf[0].Mental1_Q4_sf[0].M1_Q4_Details_sf[0].Q4[0].Mental2_Q4_details[0]
+FieldNameAlt: Provide additional details about support received, optional.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page12_Mental2[0].PatientName[0]
+FieldNameAlt: Mental functions necessary for everyday life. Patient's name. Instance 2.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie1_sf[0].Sub1_sf[0].M2_Q5_C1_S1_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie1_sf[0].Sub1_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie1_sf[0].Sub2_sf[0].M2_Q5_C1_S2_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie1_sf[0].Sub2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie1_sf[0].Sub3_sf[0].M2_Q5_C1_S3_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie1_sf[0].Sub3_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie1_sf[0].Sub4_sf[0].M2_Q5_C1_S4_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie1_sf[0].Sub4_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie1_sf[0].Sub5_sf[0].M2_Q5_C1_S5_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie1_sf[0].Sub5_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie1_sf[0].Sub6_sf[0].M2_Q5_C1_S6_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie1_sf[0].Sub6_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie1_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie2_sf[0].Sub1_sf[0].M2_Q5_C2_S1_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie2_sf[0].Sub1_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie2_sf[0].Sub2_sf[0].M2_Q5_C2_S2_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie2_sf[0].Sub2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie3_sf[0].Sub1_sf[0].M2_Q5_C3_S1_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie3_sf[0].Sub1_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie3_sf[0].Sub2_sf[0].M2_Q5_C3_S2_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie3_sf[0].Sub2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie3_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie4_sf[0].Sub1_sf[0].M2_Q5_C4_S1_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie4_sf[0].Sub1_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie4_sf[0].Sub2_sf[0].M2_Q5_C4_S2_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie4_sf[0].Sub2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie4_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie5_sf[0].Sub1_sf[0].M2_Q5_C5_S1_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie5_sf[0].Sub1_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie5_sf[0].Sub2_sf[0].M2_Q5_C5_S2_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie5_sf[0].Sub2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie5_sf[0].Sub3_sf[0].M2_Q5_C5_S3_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie5_sf[0].Sub3_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie5_sf[0].Sub4_sf[0].M2_Q5_C5_S4_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie5_sf[0].Sub4_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie5_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie6_sf[0].Sub1_sf[0].M2_Q5_C6_S1_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie6_sf[0].Sub1_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie6_sf[0].Sub2_sf[0].M2_Q5_C6_S2_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie6_sf[0].Sub2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie6_sf[0].Sub3_sf[0].M2_Q5_C6_S3_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie6_sf[0].Sub3_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie6_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie7_sf[0].Sub1_sf[0].M2_Q5_C7_S1_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie7_sf[0].Sub1_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie7_sf[0].Sub2_sf[0].M2_Q5_C7_S2_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie7_sf[0].Sub2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie7_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie8_sf[0].Sub1_sf[0].M2_Q5_C8_S1_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie8_sf[0].Sub1_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie8_sf[0].Sub2_sf[0].M2_Q5_C8_S2_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie8_sf[0].Sub2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie8_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie9_sf[0].Sub1_sf[0].M2_Q5_C9_S1_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie9_sf[0].Sub1_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie9_sf[0].Sub2_sf[0].M2_Q5_C9_S2_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie9_sf[0].Sub2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie9_sf[0].Sub3_sf[0].M2_Q5_C9_S3_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie9_sf[0].Sub3_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie9_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie10_sf[0].Sub1_sf[0].M2_Q5_C10_S1_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie10_sf[0].Sub1_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie10_sf[0].Sub2_sf[0].M2_Q5_C10_S2_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie10_sf[0].Sub2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0].Categorie10_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0].Table_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: 
+FieldName: form1[0].Page12_Mental2[0].Mental2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page13_Mental3[0].PatientName[0]
+FieldNameAlt: Mental functions necessary for everyday life. Patient's name. Instance 3.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page13_Mental3[0].Mental3_sf[0].Mental3_Q6_sf[0].Q6_details_sf[0].Q6[0].Mental_Q6_details[0]
+FieldNameAlt: Provide examples that describe your patient's impairment if you indicated they have some limitations on page 12, or if you have additional examples related to your patient's ability to perform mental functions necessary for everyday life.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page13_Mental3[0].Mental3_sf[0].Mental3_Q7_sf[0].M3_Q7_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page13_Mental3[0].Mental3_sf[0].Mental3_Q7_sf[0].Footnote[0]
+FieldNameAlt: Footnote
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page13_Mental3[0].Mental3_sf[0].Mental3_Q8_sf[0].M3_Q8_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page13_Mental3[0].Mental3_sf[0].Mental3_Q8_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page13_Mental3[0].Mental3_sf[0].Mental3_Q9_sf[0].Year_sf[0].Year[0]
+FieldNameAlt: Provide the year when your patient became impaired based on your previous answers. Year 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page13_Mental3[0].Mental3_sf[0].Mental3_Q10_sf[0].M3_Q10_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page13_Mental3[0].Mental3_sf[0].Mental3_Q10_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page13_Mental3[0].Mental3_sf[0].Mental3_Q11_sf[0].M3_Q11_Check_sf[0].M3_Q11_Check[0]
+FieldNameAlt: Has your patient’s impairment in performing mental functions necessary for everyday life improved or is it likely to improve to such an extent that they would no longer be impaired? Yes.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page13_Mental3[0].Mental3_sf[0].Mental3_Q11_sf[0].M3_Q11_Check_sf[0].Year_sf[0].Mental3_Q11_Year[0]
+FieldNameAlt: Has your patient’s impairment in performing mental functions necessary for everyday life improved or is it likely to improve to such an extent that they would no longer be impaired? Yes. Provide year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page13_Mental3[0].Mental3_sf[0].Mental3_Q11_sf[0].M3_Q11_Check_sf[0].M3_Q11_Check[1]
+FieldNameAlt: Has your patient’s impairment in performing mental functions necessary for everyday life improved or is it likely to improve to such an extent that they would no longer be impaired? No.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page13_Mental3[0].Mental3_sf[0].Mental3_Q11_sf[0].M3_Q11_Check_sf[0].M3_Q11_Check[2]
+FieldNameAlt: Has your patient’s impairment in performing mental functions necessary for everyday life improved or is it likely to improve to such an extent that they would no longer be impaired? Unsure.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page14_Cumulative[0].PatientName[0]
+FieldNameAlt: Cumulative effect of significant limitations. Patient's name.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page14_Cumulative[0].Initial_sf[0].Cumul_Doctor[0]
+FieldNameAlt: If your patient is impaired in two or more categories, initial your professional designation and complete this section. Medical doctor. 
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page14_Cumulative[0].Initial_sf[0].Cumul_Nurse[0]
+FieldNameAlt: If your patient is impaired in two or more categories, initial your professional designation and complete this section. Nurse practitioner.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page14_Cumulative[0].Initial_sf[0].Cumul_Thera[0]
+FieldNameAlt: If your patient is impaired in two or more categories, initial your professional designation and complete this section. Occupational therapist.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Initial_sf[0].Note2[0]
+FieldNameAlt: Note2
+FieldFlags: 65536
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q1_sf[0].Cumul_Q1_Check1[0]
+FieldNameAlt: Select all categories in which your patient has significant limitations, even with appropriate therapy, medication, and devices. Vision.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q1_sf[0].Cumul_Q1_Check2[0]
+FieldNameAlt: Speaking
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q1_sf[0].Cumul_Q1_Check3[0]
+FieldNameAlt: Hearing
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q1_sf[0].Cumul_Q1_Check4[0]
+FieldNameAlt: Walking
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q1_sf[0].Cumul_Q1_Check5[0]
+FieldNameAlt: Eliminating (bowel or bladder functions)
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q1_sf[0].Cumul_Q1_Check6[0]
+FieldNameAlt: Feeding
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q1_sf[0].Cumul_Q1_Check7[0]
+FieldNameAlt: Dressing
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q1_sf[0].Cumul_Q1_Check8[0]
+FieldNameAlt: Mental functions necessary for everyday life
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q2_sf[0].Q2_details_sf[0].Q2[0].Cumul_Q2_details[0]
+FieldNameAlt: Provide examples that describe your patient's significant limitations in the categories of impairment you selected above, despite the use of appropriate therapy, medication, and devices. This is mandatory.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q3_sf[0].Cumul_Q3_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q3_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q4_sf[0].Cumul_Q4_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q4_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q5_sf[0].Year_sf[0].Cumul_Q5_Year[0]
+FieldNameAlt: Provide the year the cumulative effect of the limitations described above began. Year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q6_sf[0].Cumul_Q6_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q6_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q7_sf[0].Cumul_Q7_Check_sf[0].Cumul_Q7_Check[0]
+FieldNameAlt: Has your patient’s impairments improved, or are they expected to improve to such an extent that your patient would no longer be impaired in at least two of the categories selected? Yes.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q7_sf[0].Cumul_Q7_Check_sf[0].Year_sf[0].Cumul_Q7_Year[0]
+FieldNameAlt: Has your patient’s impairments improved, or are they expected to improve to such an extent that your patient would no longer be impaired in at least two of the categories selected? Yes. Provide year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q7_sf[0].Cumul_Q7_Check_sf[0].Cumul_Q7_Check[1]
+FieldNameAlt: Has your patient’s impairments improved, or are they expected to improve to such an extent that your patient would no longer be impaired in at least two of the categories selected? No.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page14_Cumulative[0].Cumulative_sf[0].Cumul_Q7_sf[0].Cumul_Q7_Check_sf[0].Cumul_Q7_Check[2]
+FieldNameAlt: Has your patient’s impairments improved, or are they expected to improve to such an extent that your patient would no longer be impaired in at least two of the categories selected? Unsure.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page15_LST[0].PatientName[0]
+FieldNameAlt: Life-sustaining therapy. Patient's name. 
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page15_LST[0].LST_Doctor[0]
+FieldNameAlt: Life-sustaining therapy. Initial your professional designation if this category is applicable to your patient. Medical doctor.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: form1[0].Page15_LST[0].LST_Nurse[0]
+FieldNameAlt: Life-sustaining therapy. Initial your professional designation if this category is applicable to your patient. Nurse practitioner.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].Info_sf[0].LST_Q1_sf[0].LST_RadioButtonGroup1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page15_LST[0].LST_sf[0].Info_sf[0].LST_Q1_sf[0].Year[0].NumericField_Comb12_CaptionTop_Field[0]
+FieldNameAlt: NumericField_Comb12_CaptionTop_Field
+FieldFlags: 25165825
+FieldValue: 
+FieldValue: 202
+FieldValueDefault: 202
+FieldJustification: Center
+FieldMaxLength: 3
+---
+FieldType: Text
+FieldName: form1[0].Page15_LST[0].LST_sf[0].Info_sf[0].LST_Q1_sf[0].Year[0].Numeric_NoDecimal_BordersAll[0]
+FieldNameAlt: Indicate when your patient was diagnosed with type 1 diabetes. 2021 and later. Provide the year and skip to the Certification section. Last digit of the year.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Center
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].LST_list[0].LST_Q2_Check1[0]
+FieldNameAlt: Indicate your patient's life-sustaining therapy and medical conditions. Life-sustaining therapy. Multiple daily insulin injections.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].LST_list[0].LST_Q2_Check2[0]
+FieldNameAlt: Insulin pump
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].LST_list[0].LST_Q2_Check3[0]
+FieldNameAlt: Hemodialysis
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].LST_list[0].LST_Q2_Check4[0]
+FieldNameAlt: Peritoneal dialysis
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].LST_list[0].LST_Q2_Check5[0]
+FieldNameAlt: Intermittent oxygen therapy
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].LST_list[0].LST_Q2_Check6[0]
+FieldNameAlt: 24-hour oxygen therapy
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].LST_list[0].LST_Q2_Check7[0]
+FieldNameAlt: Tube feeding
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].LST_list[0].LST_Q2_Check8[0]
+FieldNameAlt: Chest physiotherapy
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].LST_list[0].LST_Q2_Check9[0]
+FieldNameAlt: Life-sustaining therapy. Other, specify.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].LST_list[0].Other_text_LST[0]
+FieldNameAlt: Life-sustaining therapy. Other, specify.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].Med_Cond_list[0].LST_Q2_Check10[0]
+FieldNameAlt: Indicate your patient's life-sustaining therapy and medical conditions. Medical conditions. Type 1 diabetes.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].Med_Cond_list[0].LST_Q2_Check11[0]
+FieldNameAlt: Type 2 diabetes
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].Med_Cond_list[0].LST_Q2_Check12[0]
+FieldNameAlt: End-stage renal disease
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].Med_Cond_list[0].LST_Q2_Check13[0]
+FieldNameAlt: Phenylketonuria (PKU)
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].Med_Cond_list[0].LST_Q2_Check14[0]
+FieldNameAlt: Cystic fibrosis
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].Med_Cond_list[0].LST_Q2_Check15[0]
+FieldNameAlt: Medical condition. Other, specify.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q2_sf[0].Med_Cond_list[0].Other_text_mc[0]
+FieldNameAlt: Medical condition. Other, specify.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q3_sf[0].LST_Q3_Details_sf[0].Q3[0].LST_Q3_details[0]
+FieldNameAlt: List the eligible activities for which the patient or another person dedicates time to administer the life-sustaining therapy. See above reference list.
+FieldFlags: 8392704
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q4_sf[0].LST_Q4_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q4_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q5_sf[0].LST_Q5_Week[0]
+FieldNameAlt: Provide the minimum number of times per week your patient needs to receive the life-sustaining therapy. Times per week.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Right
+---
+FieldType: Text
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q6_sf[0].LST_Q6_Week[0]
+FieldNameAlt: Provide the average number of hours per week your patient or another person needs to dedicate to activities in order to administer the life-sustaining therapy. Hours per week.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Right
+---
+FieldType: Text
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q7_sf[0].Year_sf[0].LST_Q7_Year[0]
+FieldNameAlt: Provide the year your patient began to need life-sustaining therapy as per your previous answers above. Year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q8_sf[0].LST_Q8_RadioButtonList1[0]
+FieldFlags: 49152
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q8_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q9_sf[0].LST_Q9_Check_sf[0].LST_Q9_Check1[0]
+FieldNameAlt: Has your patient's impairment that required the life-sustaining therapy improved, or is it likely to improve to such an extent that your patient would no longer be in need of the life-sustaining therapy? Yes.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q9_sf[0].LST_Q9_Check_sf[0].Year_sf[0].LST_Q9_Year[0]
+FieldNameAlt: Has your patient's impairment that required the life-sustaining therapy improved, or is it likely to improve to such an extent that your patient would no longer be in need of the life-sustaining therapy? Yes. Provide year, 4 digits.
+FieldFlags: 25165824
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 4
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q9_sf[0].LST_Q9_Check_sf[0].LST_Q9_Check1[1]
+FieldNameAlt: Has your patient's impairment that required the life-sustaining therapy improved, or is it likely to improve to such an extent that your patient would no longer be in need of the life-sustaining therapy? No.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: form1[0].Page15_LST[0].LST_sf[0].LST_Q9_sf[0].LST_Q9_Check_sf[0].LST_Q9_Check1[2]
+FieldNameAlt: Has your patient's impairment that required the life-sustaining therapy improved, or is it likely to improve to such an extent that your patient would no longer be in need of the life-sustaining therapy? Unsure.
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 3
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: form1[0].Page16_Certification[0].PatientName[0]
+FieldNameAlt: Certification. Patient's name. Mandatory field.
+FieldFlags: 8388610
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page16_Certification[0].Certification_sf[0].Cert_Q1_sf[0].Cert_Q1_Year1[0]
+FieldNameAlt: For which years has the person with the disability been your patient? Mandatory field.
+FieldFlags: 8388610
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page16_Certification[0].Certification_sf[0].Cert_Q1_sf[0].Cert_Q1_Year2[0]
+FieldNameAlt: For which years has the person with the disability been your patient? To. Mandatory field.
+FieldFlags: 8388610
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page16_Certification[0].Certification_sf[0].Cert_Q2_sf[0].Cert_Q2_RadioButtonList1[0]
+FieldFlags: 49154
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page16_Certification[0].Certification_sf[0].Cert_Q2_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: form1[0].Page16_Certification[0].Certification_sf[0].Cert_type_sf[0].Cert_Med_RadioButtonGroup1[0]
+FieldFlags: 49154
+FieldValue: 
+FieldJustification: Left
+FieldStateOption: 1
+FieldStateOption: 2
+FieldStateOption: 3
+FieldStateOption: 4
+FieldStateOption: 5
+FieldStateOption: 6
+FieldStateOption: 7
+FieldStateOption: 8
+FieldStateOption: Off
+---
+FieldType: 
+FieldName: form1[0].Page16_Certification[0].Certification_sf[0].Cert_type_sf[0]
+FieldFlags: 0
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page16_Certification[0].Certification_sf[0].Cert_Sign_sf[0].PatientName[0]
+FieldNameAlt: Name. Mandatory field.
+FieldFlags: 8388610
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page16_Certification[0].Certification_sf[0].Cert_Sign_sf[0].Cert_License[0]
+FieldNameAlt: Medical license or registration number. Optional.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page16_Certification[0].Certification_sf[0].Cert_Sign_sf[0].Cert_TelephoneNumber[0]
+FieldNameAlt: Telephone number, 10 digits. Mandatory field.
+FieldFlags: 8388610
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page16_Certification[0].Certification_sf[0].Cert_Sign_sf[0].Date_Comb[0].Certification_Date_Fill[0]
+FieldNameAlt: Signature date. Mandatory field. Year, 4 digits. Month, 2 digits. Day, 2 digits.
+FieldFlags: 25165826
+FieldValue: 
+FieldJustification: Left
+FieldMaxLength: 8
+---
+FieldType: Text
+FieldName: form1[0].Page16_Certification[0].Certification_sf[0].Cert_Sign_sf[0].Cert_Address[0]
+FieldNameAlt: Address. Mandatory field.
+FieldFlags: 8392706
+FieldValue: 
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: form1[0].Page16_Certification[0].Internal[0]
+FieldNameAlt: Form T2201. For internal use.
+FieldFlags: 8388608
+FieldValue: 
+FieldJustification: Left

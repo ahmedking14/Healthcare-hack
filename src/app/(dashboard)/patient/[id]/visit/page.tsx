@@ -11,6 +11,7 @@ import { GuidelineNudgeCard } from "@/components/visit/GuidelineNudgeCard";
 import { WhatMattersNowCard } from "@/components/visit/WhatMattersNowCard";
 import { QuickActionsBar } from "@/components/actions/QuickActionsBar";
 import { CarePlanActionsPanel } from "@/components/actions/CarePlanActionsPanel";
+import { FormsSummaryCard } from "@/components/forms/FormsSummaryCard";
 import { Card } from "@/components/ui/Card";
 import { getPatient } from "@/lib/mock-data/patients";
 import { useAppStore } from "@/store/app-store";
@@ -59,6 +60,8 @@ export default function VisitPage({ params }: { params: Promise<{ id: string }> 
         <QuickActionsBar patientId={id} compact />
 
         <CarePlanActionsPanel patientId={id} />
+
+        <FormsSummaryCard patientId={id} />
       </div>
     </AppShell>
   );

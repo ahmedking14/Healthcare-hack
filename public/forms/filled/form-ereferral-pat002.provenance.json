@@ -1,0 +1,150 @@
+{
+  "formId": "form-ereferral-pat002",
+  "formCode": "Ocean eReferral",
+  "title": "Cardiology Consultation / Referral",
+  "issuer": "OceanMD eReferral (template)",
+  "sourceUrl": "https://www.oceanmd.com/ereferral/",
+  "patient": "James Robert Whitfield",
+  "generatedAt": "2026-06-20T21:08:57.438Z",
+  "summary": {
+    "total": 17,
+    "verified": 17,
+    "unverified": 0,
+    "chartPathsChecked": 11,
+    "chartPathsResolved": 9
+  },
+  "fields": [
+    {
+      "field": "referral_date",
+      "label": "Referral date",
+      "value": "2026-06-15",
+      "source_path": "Encounter/enc-002-followup.period.start",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "priority",
+      "label": "Priority",
+      "value": "Semi-urgent (2 weeks)",
+      "source_path": "DocumentReference/hrm-discharge-2026-06-07#d6",
+      "sourceQuote": "Cardiac Function Clinic in 2 weeks; consider ICD/CRT assessment",
+      "verified": true
+    },
+    {
+      "field": "referring_provider",
+      "label": "Referring provider",
+      "value": "Dr. Sarah Chen, MD, CCFP — Family Medicine",
+      "source_path": "Practitioner/prac-chen.name[0].text",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "referring_cpso",
+      "label": "Referring provider CPSO #",
+      "value": "84213",
+      "source_path": "Practitioner/prac-chen.identifier(type=CPSO).value",
+      "verified": true,
+      "source_resolves": false
+    },
+    {
+      "field": "referring_contact",
+      "label": "Referring provider contact",
+      "value": "218 Dundas Street West, Suite 400, Toronto, ON M5T 1G8 · T 416-555-0142 · F 416-555-0143",
+      "source_path": "Practitioner/prac-chen.address[0].text",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "receiving_service",
+      "label": "Receiving service / specialist",
+      "value": "Cardiology — Dr. Adeola Okafor",
+      "source_path": "Practitioner/prac-cardio.name[0].text",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "patient_name",
+      "label": "Patient name",
+      "value": "James Robert Whitfield",
+      "source_path": "Patient/pat-002.name[0].text",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "patient_dob",
+      "label": "Patient date of birth",
+      "value": "1955-11-02",
+      "source_path": "Patient/pat-002.birthDate",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "patient_hcn",
+      "label": "Health card number",
+      "value": "5274 819 663 KH",
+      "source_path": "Patient/pat-002.identifier(type=ON-HCN).value",
+      "verified": true,
+      "source_resolves": false
+    },
+    {
+      "field": "patient_gender",
+      "label": "Gender",
+      "value": "male",
+      "source_path": "Patient/pat-002.gender",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "patient_address",
+      "label": "Patient address",
+      "value": "47 Maplewood Crescent, Scarborough, ON M1K 2R8",
+      "source_path": "Patient/pat-002.address[0].text",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "patient_phone",
+      "label": "Patient phone",
+      "value": "416-555-0987",
+      "source_path": "Patient/pat-002.telecom[0].value",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "reason_for_referral",
+      "label": "Reason for referral",
+      "value": "HFrEF (LVEF 30%, NYHA III) following admission for acute decompensation. Requesting cardiology reassessment and ICD/CRT device-therapy evaluation given persistent EF ≤ 35%.",
+      "source_path": "Transcript/visit-2026-06-15#t9",
+      "sourceQuote": "refer you back to Dr. Okafor in cardiology for device-therapy assessment given the EF of 30 percent",
+      "verified": true
+    },
+    {
+      "field": "clinical_history",
+      "label": "Relevant clinical history",
+      "value": "Heart failure with reduced ejection fraction (HFrEF), LVEF 30% (I50.22); Atrial fibrillation (I48.91); CKD Stage 3 (eGFR 42) (N18.3)",
+      "source_path": "Condition?subject=Patient/pat-002",
+      "verified": true
+    },
+    {
+      "field": "current_medications",
+      "label": "Current medications",
+      "value": "Furosemide 40 mg — 40 mg PO twice daily\nSacubitril/valsartan (Entresto) 49/51 mg — 49/51 mg PO twice daily\nMetoprolol succinate 50 mg — 50 mg PO once daily\nSpironolactone 25 mg — 25 mg PO once daily\nApixaban 5 mg — 5 mg PO twice daily\nEmpagliflozin 10 mg — 10 mg PO once daily",
+      "source_path": "MedicationRequest?subject=Patient/pat-002&status=active",
+      "verified": true
+    },
+    {
+      "field": "investigations",
+      "label": "Relevant investigations",
+      "value": "NT-proBNP 4820 pg/mL (2026-06-08, critical); LVEF 30% (echo 2026-05-20); eGFR 42; K+ 5.3",
+      "source_path": "Observation/obs-002-ntprobnp; Observation/obs-002-lvef",
+      "verified": true
+    },
+    {
+      "field": "investigations_source",
+      "label": "Source documents",
+      "value": "OLIS Laboratory Report 2026-06-08; HRM Discharge Summary 2026-06-07",
+      "source_path": "DiagnosticReport/olis-2026-06-08; DocumentReference/hrm-discharge-2026-06-07",
+      "verified": true
+    }
+  ]
+}

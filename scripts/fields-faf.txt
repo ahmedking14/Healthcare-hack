@@ -1,0 +1,786 @@
+---
+FieldType: Text
+FieldName: goto
+FieldFlags: 0
+FieldValue: ...go to form
+FieldValueDefault: ...go to form
+FieldJustification: Right
+---
+FieldType: Text
+FieldName: txtworkersareacode
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 3
+---
+FieldType: Text
+FieldName: txtworkerstelephoneno
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 12
+---
+FieldType: Text
+FieldName: txtworkersaddress
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 35
+---
+FieldType: Text
+FieldName: txtworkerscitytown
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 20
+---
+FieldType: Text
+FieldName: txtworkersprovince
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 2
+---
+FieldType: Text
+FieldName: txtworkerspostalcode
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 9
+---
+FieldType: Text
+FieldName: txtemployersname
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 35
+---
+FieldType: Text
+FieldName: txtemployersaddress
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 35
+---
+FieldType: Text
+FieldName: txtemployerscitytown
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 20
+---
+FieldType: Text
+FieldName: txtemployersprovince
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 2
+---
+FieldType: Text
+FieldName: txtemployerspostalcode
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 9
+---
+FieldType: Text
+FieldName: txtworkerdob
+FieldNameAlt: dd/mm/yyyy
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 12
+---
+FieldType: Text
+FieldName: txtworkerdoa
+FieldNameAlt: dd/mm/yyyy
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 12
+---
+FieldType: Text
+FieldName: txtemployersareacodetel
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 3
+---
+FieldType: Text
+FieldName: txtemployerstelephoneno
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 12
+---
+FieldType: Text
+FieldName: txtemployersareacodefax
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 3
+---
+FieldType: Text
+FieldName: txtemployersfaxno
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 12
+---
+FieldType: Text
+FieldName: txt1typeofjob
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 40
+---
+FieldType: Text
+FieldName: txt1areasofinjury
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 30
+---
+FieldType: Button
+FieldName: cb2discussedrtw
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+FieldStateOption: no
+---
+FieldType: Text
+FieldName: txt2ifnowhatdate
+FieldNameAlt: dd/mm/yyyy
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 12
+---
+FieldType: Text
+FieldName: txtemployercontact
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 40
+---
+FieldType: Text
+FieldName: txtemployercontactposition
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 30
+---
+FieldType: Text
+FieldName: txtworkersigdate
+FieldNameAlt: dd/mm/yyyy
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 12
+---
+FieldType: Button
+FieldName: cbChealthdes1
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: CHIROPRACTOR
+FieldStateOption: Off
+FieldStateOption: PHYSICIAN
+FieldStateOption: PHYSIO
+FieldStateOption: REGISTERED NURSE
+FieldStateOption: OTHER
+---
+FieldType: Text
+FieldName: txtChealthprofessionaldesotherdesc
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 25
+---
+FieldType: Button
+FieldName: cbcareyouregistered1
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+FieldStateOption: no
+---
+FieldType: Text
+FieldName: txtwsibproviderno
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 14
+---
+FieldType: Text
+FieldName: txtChealthprofessionalname
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 45
+---
+FieldType: Text
+FieldName: txtCinvoicenumber
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 10
+---
+FieldType: Text
+FieldName: txtChealthprofessionaladdress
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 45
+---
+FieldType: Text
+FieldName: txtChealthprofessionalcitytown
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 35
+---
+FieldType: Text
+FieldName: txtChealthprofessionalprov
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 2
+---
+FieldType: Text
+FieldName: txtChealthprofessionalpostalcocde
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 9
+---
+FieldType: Text
+FieldName: txthealthprofessionalareacodefax
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 3
+---
+FieldType: Text
+FieldName: txthealthprofessionalfaxno
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 12
+---
+FieldType: Text
+FieldName: txthealthprofessionalareacode
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 3
+---
+FieldType: Text
+FieldName: txthealthprofessionalphoneno
+FieldFlags: 8388608
+FieldJustification: Left
+FieldMaxLength: 12
+---
+FieldType: Text
+FieldName: txthealthprofessionalsigdate
+FieldNameAlt: dd/mm/yyyy
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 12
+---
+FieldType: Text
+FieldName: txtD1dateofassessment
+FieldNameAlt: dd/mm/yyyy
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 12
+---
+FieldType: Button
+FieldName: CBQ21
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: Off
+FieldStateOption: RTWNORESTRICTION
+FieldStateOption: RTWWITHRESTRICTION
+FieldStateOption: NORTW
+---
+FieldType: Button
+FieldName: cbE1walking1 FULL
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: YES
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1walking1 100
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1walking1 100TO200
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1walking1 OTHER
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: YES
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1standing1 FULL
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1standing1 15
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1standing1 15TO30
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1standing1 OTHER
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1sitting1
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1sitting1 30
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1sitting1 30TO60
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1sitting1 OTHER
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1liftingfloortowaist1 FULL
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1liftingfloortowaist1 5
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1liftingfloortowaist1 5TO10
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1liftingfloortowaist1 OTHER
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1liftingwaisttoshoulder1FULL
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1liftingwaisttoshoulder1 5K
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1liftingwaisttoshoulder1 5TO10
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1liftingwaisttoshoulder1OTHER
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1lstairclimbing1FULL
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1lstairclimbing15 STEPS
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1lstairclimbing1 5TO10STEPS
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1lstairclimbing1 OTHER
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1lladderclimbing1 FULL
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1lladderclimbing1 1TO3
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1lladderclimbing1 4TO6
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE1lladderclimbing1 OTHER
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbEabilitytousepublictransit1
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+FieldStateOption: no
+---
+FieldType: Button
+FieldName: cbE1abilitytodrivecar1
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+FieldStateOption: no
+---
+FieldType: Button
+FieldName: cbE2restrictionsbending
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionsaboveshoulder
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionschemical
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionsenvironmental
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionshands
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionshandsgrippingleft
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionshandsgrippingright
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionshandspinchingleft
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionshandspinchingright
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionshandsotherleft
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionshandsotherright
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionspushing
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionspushingleftarm
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionspushingrightarm
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionspushingother
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionsoperatingequipment
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionssideeffects
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionsvibration
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionsvibrationwholebody
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbE2restrictionsvibrationhandarm
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: txtE3additionalcomments
+FieldFlags: 4096
+FieldJustification: Left
+FieldMaxLength: 655
+---
+FieldType: Button
+FieldName: cbE4howlong
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: 1-2 days
+FieldStateOption: Off
+FieldStateOption: 3-7 days
+FieldStateOption: 8-14 days
+FieldStateOption: 14 + days
+---
+FieldType: Button
+FieldName: cbE5discussedrtw
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: yes
+FieldStateOption: Off
+FieldStateOption: no
+---
+FieldType: Button
+FieldName: cbE6workhoursstartdate
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: reg full time hours
+FieldStateOption: Off
+FieldStateOption: modified hours
+FieldStateOption: graduated hours
+---
+FieldType: Text
+FieldName: txtE6workhoursstarted
+FieldNameAlt: dd/mm/yyyy
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 12
+---
+FieldType: Text
+FieldName: txtFdateofnextappointment
+FieldNameAlt: dd/mm/yyyy
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 12
+---
+FieldType: Button
+FieldName: cbIhaveprovidedthisFAFworker
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: worker
+FieldStateOption: Off
+---
+FieldType: Button
+FieldName: cbIhaveprovidedthisFAFemployer
+FieldFlags: 0
+FieldJustification: Left
+FieldStateOption: employer
+FieldStateOption: Off
+---
+FieldType: Text
+FieldName: txtCLAIMNO
+FieldFlags: 0
+FieldJustification: Center
+FieldMaxLength: 12
+---
+FieldType: Text
+FieldName: txtworkersfirstname
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 20
+---
+FieldType: Text
+FieldName: txtworkerslastname
+FieldFlags: 0
+FieldJustification: Left
+FieldMaxLength: 35
+---
+FieldType: Text
+FieldName: goto2
+FieldFlags: 0
+FieldValue: ...go to next page
+FieldValueDefault: ...go to next page
+FieldJustification: Right
+---
+FieldType: Text
+FieldName: gohome
+FieldFlags: 0
+FieldValue: ...go to home page
+FieldValueDefault: ...go to home page
+FieldJustification: Right
+---
+FieldType: Text
+FieldName: TxtHSTREGNO
+FieldFlags: 8388608
+FieldJustification: Center
+FieldMaxLength: 9
+---
+FieldType: Text
+FieldName: TxtHSTAMOUNT
+FieldFlags: 8388608
+FieldJustification: Right
+FieldMaxLength: 8
+---
+FieldType: Button
+FieldName: Start herenew
+FieldFlags: 65536
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: Help
+FieldFlags: 4097
+FieldValue: Use this button to clear the data field.
+FieldValueDefault: Use this button to clear the data field.
+FieldJustification: Right
+---
+FieldType: Text
+FieldName: Helpsave
+FieldFlags: 8388609
+FieldValue: SAVE feature works only when using Acrobat Reader 8 or higher.
+FieldValueDefault: SAVE feature works only whenusing Acrobat Reader 8 or higher.
+FieldJustification: Right
+---
+FieldType: Text
+FieldName: Helpprint
+FieldFlags: 8392705
+FieldValue: When printing select ONLY the pages that you want to PRINT
+FieldValueDefault: When printing select ONLY the pages that you want to PRINT
+FieldJustification: Center
+---
+FieldType: Button
+FieldName: print button
+FieldFlags: 65536
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: reset button
+FieldFlags: 65536
+FieldJustification: Left
+---
+FieldType: Button
+FieldName: save button
+FieldFlags: 65536
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: SignatureA
+FieldFlags: 8388609
+FieldValue: Type your name and upload, or print and sign before returning to WSIB. 
+FieldValueDefault: Type your name and upload, or print and sign before returning to WSIB. 
+FieldJustification: Center
+---
+FieldType: Text
+FieldName: Signature-english
+FieldFlags: 8388608
+FieldJustification: Left
+---
+FieldType: Text
+FieldName: Signature-english2
+FieldFlags: 8388608
+FieldJustification: Center

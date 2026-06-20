@@ -1,0 +1,308 @@
+{
+  "formId": "form-faf2647a-pat002",
+  "formCode": "2647A (12/25)",
+  "title": "Functional Abilities Form (FAF) for Early and Safe Return to Work",
+  "issuer": "Workplace Safety and Insurance Board (WSIB)",
+  "sourceUrl": "https://www.wsib.ca/sites/default/files/2025-12/2647a_202512_faf_web.pdf",
+  "patient": "James Robert Whitfield",
+  "generatedAt": "2026-06-20T21:08:57.401Z",
+  "summary": {
+    "total": 37,
+    "verified": 35,
+    "unverified": 2,
+    "chartPathsChecked": 25,
+    "chartPathsResolved": 25
+  },
+  "fields": [
+    {
+      "field": "txtworkersfirstname",
+      "label": "Worker first name",
+      "value": "James",
+      "source_path": "Patient/pat-002.name[0].given[0]",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtworkerslastname",
+      "label": "Worker last name",
+      "value": "Whitfield",
+      "source_path": "Patient/pat-002.name[0].family",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtworkerdob",
+      "label": "Worker date of birth",
+      "value": "02/11/1955",
+      "source_path": "Patient/pat-002.birthDate",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtworkerdoa",
+      "label": "Date of accident",
+      "value": "28/05/2026",
+      "source_path": "Condition/cond-002-lumbar.onsetDateTime",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtworkersaddress",
+      "label": "Worker address",
+      "value": "47 Maplewood Crescent",
+      "source_path": "Patient/pat-002.address[0].line[0]",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtworkerscitytown",
+      "label": "Worker city/town",
+      "value": "Scarborough",
+      "source_path": "Patient/pat-002.address[0].city",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtworkersprovince",
+      "label": "Worker province",
+      "value": "ON",
+      "source_path": "Patient/pat-002.address[0].state",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtworkerspostalcode",
+      "label": "Worker postal code",
+      "value": "M1K 2R8",
+      "source_path": "Patient/pat-002.address[0].postalCode",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtworkersareacode",
+      "label": "Worker phone area code",
+      "value": "416",
+      "source_path": "Patient/pat-002.telecom[0].value",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtworkerstelephoneno",
+      "label": "Worker phone number",
+      "value": "555-0987",
+      "source_path": "Patient/pat-002.telecom[0].value",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txt1typeofjob",
+      "label": "Type of job",
+      "value": "Facilities / custodial worker (part-time)",
+      "source_path": "Condition/cond-002-lumbar.note",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txt1areasofinjury",
+      "label": "Area(s) of injury",
+      "value": "Lower back (lumbar spine)",
+      "source_path": "Condition/cond-002-lumbar.code.text",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtCLAIMNO",
+      "label": "WSIB claim number",
+      "value": "",
+      "source_path": "(no chart source — assigned by WSIB)",
+      "verified": false
+    },
+    {
+      "field": "cbChealthdes1",
+      "label": "Health professional designation",
+      "value": "Physician",
+      "source_path": "Practitioner/prac-chen.qualification",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "cbcareyouregistered1",
+      "label": "Registered with a regulatory body?",
+      "value": "Yes",
+      "source_path": "Practitioner/prac-chen.identifier(type=CPSO)",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtChealthprofessionalname",
+      "label": "Health professional name",
+      "value": "Dr. Sarah Chen",
+      "source_path": "Practitioner/prac-chen.name[0].text",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtChealthprofessionaladdress",
+      "label": "Health professional address",
+      "value": "218 Dundas Street West, Suite 400",
+      "source_path": "Practitioner/prac-chen.address[0].line[0]",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtChealthprofessionalcitytown",
+      "label": "Health professional city/town",
+      "value": "Toronto",
+      "source_path": "Practitioner/prac-chen.address[0].city",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtChealthprofessionalprov",
+      "label": "Health professional province",
+      "value": "ON",
+      "source_path": "Practitioner/prac-chen.address[0].state",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtChealthprofessionalpostalcocde",
+      "label": "Health professional postal code",
+      "value": "M5T 1G8",
+      "source_path": "Practitioner/prac-chen.address[0].postalCode",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txthealthprofessionalareacode",
+      "label": "Health professional phone area code",
+      "value": "416",
+      "source_path": "Practitioner/prac-chen.telecom(system=phone)",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txthealthprofessionalphoneno",
+      "label": "Health professional phone number",
+      "value": "555-0142",
+      "source_path": "Practitioner/prac-chen.telecom(system=phone)",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txthealthprofessionalareacodefax",
+      "label": "Health professional fax area code",
+      "value": "416",
+      "source_path": "Practitioner/prac-chen.telecom(system=fax)",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txthealthprofessionalfaxno",
+      "label": "Health professional fax number",
+      "value": "555-0143",
+      "source_path": "Practitioner/prac-chen.telecom(system=fax)",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txthealthprofessionalsigdate",
+      "label": "Health professional signature date",
+      "value": "15/06/2026",
+      "source_path": "Encounter/enc-002-followup.period.start",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "txtwsibproviderno",
+      "label": "WSIB provider number",
+      "value": "",
+      "source_path": "(no chart source)",
+      "verified": false
+    },
+    {
+      "field": "txtD1dateofassessment",
+      "label": "Date of assessment",
+      "value": "15/06/2026",
+      "source_path": "Encounter/enc-002-followup.period.start",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "CBQ21",
+      "label": "Return-to-work status",
+      "value": "Can return to work with restrictions",
+      "source_path": "Transcript/visit-2026-06-15#t7",
+      "sourceQuote": "you can do modified, mostly seated duties — no lifting over 5 kilograms, no repetitive bending, and limited walking",
+      "verified": true
+    },
+    {
+      "field": "cbE1walking1 OTHER",
+      "label": "Walking tolerance — other (limited)",
+      "value": "Other (≈50 m, see comments)",
+      "source_path": "Transcript/visit-2026-06-15#t3",
+      "sourceQuote": "I can't walk more than about 50 metres on the flat",
+      "verified": true
+    },
+    {
+      "field": "cbE1liftingfloortowaist1 5",
+      "label": "Lifting floor→waist — up to 5 kg",
+      "value": "Up to 5 kg",
+      "source_path": "Transcript/visit-2026-06-15#t6",
+      "sourceQuote": "lifting anything over about 5 kilos sets it off",
+      "verified": true
+    },
+    {
+      "field": "cbE1liftingwaisttoshoulder1 5K",
+      "label": "Lifting waist→shoulder — up to 5 kg",
+      "value": "Up to 5 kg",
+      "source_path": "Transcript/visit-2026-06-15#t6",
+      "verified": true
+    },
+    {
+      "field": "cbE2restrictionsbending",
+      "label": "Restriction — repetitive bending",
+      "value": "Restricted",
+      "source_path": "Transcript/visit-2026-06-15#t7",
+      "sourceQuote": "no repetitive bending",
+      "verified": true
+    },
+    {
+      "field": "txtE3additionalcomments",
+      "label": "Additional comments",
+      "value": "Modified, mostly seated duties. No lifting >5 kg, no repetitive bending, limited walking (~50 m) due to work-related lumbar strain. Concurrent NYHA III heart failure (LVEF 30%) further limits sustained exertion. Re-assess in 2 weeks.",
+      "source_path": "Transcript/visit-2026-06-15#t7",
+      "verified": true
+    },
+    {
+      "field": "cbE4howlong",
+      "label": "Expected duration of restrictions",
+      "value": "14 + days",
+      "source_path": "Transcript/visit-2026-06-15#t7",
+      "sourceQuote": "re-assess in about two weeks",
+      "verified": true
+    },
+    {
+      "field": "cbE5discussedrtw",
+      "label": "Discussed return to work with worker?",
+      "value": "Yes",
+      "source_path": "Transcript/visit-2026-06-15#t7",
+      "verified": true
+    },
+    {
+      "field": "txtFdateofnextappointment",
+      "label": "Date of next appointment",
+      "value": "29/06/2026",
+      "source_path": "Transcript/visit-2026-06-15#t12",
+      "sourceQuote": "Next appointment in two weeks",
+      "verified": true
+    },
+    {
+      "field": "cbIhaveprovidedthisFAFworker",
+      "label": "Copy provided to worker",
+      "value": "Worker",
+      "source_path": "Encounter/enc-002-followup",
+      "verified": true
+    }
+  ]
+}

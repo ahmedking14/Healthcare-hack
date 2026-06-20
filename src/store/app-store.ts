@@ -16,11 +16,14 @@ import type {
   PatientCheckInItem,
   MockActionType,
   CarePlanStatus,
+  FilledForm,
+  FormStatus,
 } from "@/types";
 import { inboxItems as seedInbox } from "@/lib/mock-data/inbox";
 import { prepAgendaItems, prepChecklists, hiddenNotes } from "@/lib/mock-data/events";
 import { seedAuditEvents, seedSignOffItems } from "@/lib/mock-data/audit-seed";
 import { carePlanActions as seedCarePlan, patientCheckInItems as seedCheckIn } from "@/lib/mock-data/care-plan";
+import { filledForms as seedForms } from "@/lib/mock-data/forms";
 import { applyTheme, storeTheme, type Theme } from "@/lib/theme";
 
 interface InboxFilters {
@@ -49,6 +52,7 @@ interface AppState {
   carePlanActions: CarePlanAction[];
   checkInItems: PatientCheckInItem[];
   executedMockActions: string[];
+  filledForms: FilledForm[];
 
   setRole: (role: UserRole) => void;
   toggleTheme: () => void;
@@ -67,10 +71,12 @@ interface AppState {
   updateCarePlanAction: (id: string, status: CarePlanStatus, rejectReason?: string) => void;
   executeMockAction: (patientId: string, action: MockActionType, label: string) => void;
   confirmCheckInItem: (id: string) => void;
+  updateFormStatus: (id: string, status: FormStatus, rejectReason?: string) => void;
 
   getPendingSignOffCount: (patientId?: string) => number;
   canCompletePrep: (patientId: string) => boolean;
   getPendingCarePlanCount: (patientId: string) => number;
+  getPendingFormsCount: (patientId: string) => number;
 }
 
 let auditCounter = 100;
@@ -104,6 +110,7 @@ export const useAppStore = create<AppState>((set, get) => ({
   carePlanActions: seedCarePlan,
   checkInItems: seedCheckIn,
   executedMockActions: [],
+  filledForms: seedForms,
 
   setRole: (role) => set({ role }),
   toggleTheme: () =>
@@ -353,6 +360,38 @@ export const useAppStore = create<AppState>((set, get) => ({
     });
   },
 
+  updateFormStatus: (id, status, rejectReason) => {
+    set((s) => {
+      const form = s.filledForms.find((f) => f.id === id);
+      const verb =
+        status === "approved" ? "approved" : status === "rejected" ? "rejected" : status === "submitted" ? "submitted" : "reviewed";
+      return {
+        filledForms: s.filledForms.map((f) =>
+          f.id === id ? { ...f, status, rejectReason: status === "rejected" ? rejectReason : undefined } : f
+        ),
+        auditEvents: [
+          createAuditEntry({
+            patientId: form?.patientId ?? "",
+            actorType: "clinician",
+            actorId: "Dr. Chen",
+            eventType: "form_decision",
+            targetObject: form ? `${form.formCode} — ${form.title}` : id,
+            beforeValue: form?.status,
+            afterValue: status,
+            explanation:
+              rejectReason ??
+              `${form?.formCode ?? "Form"} ${verb} by clinician (${form?.verifiedCount ?? 0} fields chart-verified, ${form?.unverifiedCount ?? 0} unverified).`,
+            signOffRequired: true,
+            signOffStatus: status === "rejected" ? "rejected" : "approved",
+            overrideReason: rejectReason,
+            modelActionType: "auto-filled",
+          }),
+          ...s.auditEvents,
+        ],
+      };
+    });
+  },
+
   getPendingSignOffCount: (patientId) => {
     const items = get().signOffItems;
     const filtered = patientId ? items.filter((i) => i.patientId === patientId) : items;
@@ -367,6 +406,12 @@ export const useAppStore = create<AppState>((set, get) => ({
   getPendingCarePlanCount: (patientId) => {
     return get().carePlanActions.filter(
       (a) => a.patientId === patientId && a.status === "suggested"
+    ).length;
+  },
+
+  getPendingFormsCount: (patientId) => {
+    return get().filledForms.filter(
+      (f) => f.patientId === patientId && f.status === "pending_review"
     ).length;
   },
 }));

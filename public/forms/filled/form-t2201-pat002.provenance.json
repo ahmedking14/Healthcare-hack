@@ -1,0 +1,171 @@
+{
+  "formId": "form-t2201-pat002",
+  "formCode": "T2201 E (23)",
+  "title": "Disability Tax Credit Certificate",
+  "issuer": "Canada Revenue Agency (CRA)",
+  "sourceUrl": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2201/t2201-fill-23e.pdf",
+  "patient": "James Robert Whitfield",
+  "generatedAt": "2026-06-20T21:08:57.041Z",
+  "summary": {
+    "total": 19,
+    "verified": 19,
+    "unverified": 0,
+    "chartPathsChecked": 18,
+    "chartPathsResolved": 14
+  },
+  "fields": [
+    {
+      "field": "form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_FirstName[0]",
+      "label": "Part A — First name",
+      "value": "James Robert",
+      "source_path": "Patient/pat-002.name[0].given",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_LastName[0]",
+      "label": "Part A — Last name",
+      "value": "Whitfield",
+      "source_path": "Patient/pat-002.name[0].family",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_SINComb[0].PartA_Q1_SIN[0]",
+      "label": "Part A — Social insurance number",
+      "value": "564 731 928",
+      "source_path": "Patient/pat-002.identifier(type=SIN).value",
+      "verified": true,
+      "source_resolves": false
+    },
+    {
+      "field": "form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_Mailing[0]",
+      "label": "Part A — Mailing address",
+      "value": "47 Maplewood Crescent",
+      "source_path": "Patient/pat-002.address[0].line[0]",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_City[0]",
+      "label": "Part A — City",
+      "value": "Scarborough",
+      "source_path": "Patient/pat-002.address[0].city",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_Prov[0]",
+      "label": "Part A — Province",
+      "value": "ON",
+      "source_path": "Patient/pat-002.address[0].state",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_PostalComb[0].PartA_Q1_Postal[0]",
+      "label": "Part A — Postal code",
+      "value": "M1K 2R8",
+      "source_path": "Patient/pat-002.address[0].postalCode",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "form1[0].Page1_PartA1[0].PartA_Q1_sf[0].PartA_Q1_DOBComb[0].PartA_Q1_DOB[0]",
+      "label": "Part A — Date of birth",
+      "value": "1955-11-02",
+      "source_path": "Patient/pat-002.birthDate",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "form1[0].Page7_Walking[0].PatientName[0]",
+      "label": "Walking page — Patient name",
+      "value": "James Robert Whitfield",
+      "source_path": "Patient/pat-002.name[0].text",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "form1[0].Page7_Walking[0].Initial_sf[0].Walking_Doctor[0]",
+      "label": "Walking page — Medical doctor initials",
+      "value": "SC",
+      "source_path": "Practitioner/prac-chen.name[0] (initials)",
+      "verified": true,
+      "source_resolves": false
+    },
+    {
+      "field": "form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q1_sf[0].Q1_Details_sf[0].Q1[0].Walking_Q1_details[0]",
+      "label": "Walking page — Description of impairment effects",
+      "value": "HFrEF (LVEF 30%, NYHA III): dyspnea on minimal exertion; limited to ~50 m on the flat and 4-5 stairs before stopping. Requires assistance with errands.",
+      "source_path": "Transcript/visit-2026-06-15#t3",
+      "sourceQuote": "I can't walk more than about 50 metres on the flat before I have to stop and catch my breath.",
+      "verified": true
+    },
+    {
+      "field": "form1[0].Page7_Walking[0].Walking_sf[0].Walking_Q7_sf[0].Year_sf[0].Year[0]",
+      "label": "Walking page — Year impairment began",
+      "value": "2021",
+      "source_path": "Condition/cond-002-hf.onsetDateTime",
+      "sourceQuote": "the walking really has been limited for over a year now, ever since the heart failure got worse",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "form1[0].Page16_Certification[0].PatientName[0]",
+      "label": "Certification — Patient name",
+      "value": "James Robert Whitfield",
+      "source_path": "Patient/pat-002.name[0].text",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "form1[0].Page16_Certification[0].Certification_sf[0].Cert_type_sf[0].Cert_Med_RadioButtonGroup1[0]",
+      "label": "Certification — Practitioner type",
+      "value": "Medical doctor",
+      "source_path": "Practitioner/prac-chen.qualification",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "form1[0].Page16_Certification[0].Certification_sf[0].Cert_Sign_sf[0].PatientName[0]",
+      "label": "Certification — Practitioner name",
+      "value": "Dr. Sarah Chen",
+      "source_path": "Practitioner/prac-chen.name[0].text",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "form1[0].Page16_Certification[0].Certification_sf[0].Cert_Sign_sf[0].Cert_License[0]",
+      "label": "Certification — Licence / registration number",
+      "value": "84213",
+      "source_path": "Practitioner/prac-chen.identifier(type=CPSO).value",
+      "verified": true,
+      "source_resolves": false
+    },
+    {
+      "field": "form1[0].Page16_Certification[0].Certification_sf[0].Cert_Sign_sf[0].Cert_TelephoneNumber[0]",
+      "label": "Certification — Telephone",
+      "value": "416-555-0142",
+      "source_path": "Practitioner/prac-chen.telecom(system=phone).value",
+      "verified": true,
+      "source_resolves": false
+    },
+    {
+      "field": "form1[0].Page16_Certification[0].Certification_sf[0].Cert_Sign_sf[0].Cert_Address[0]",
+      "label": "Certification — Address",
+      "value": "218 Dundas Street West, Suite 400, Toronto, ON M5T 1G8",
+      "source_path": "Practitioner/prac-chen.address[0].text",
+      "verified": true,
+      "source_resolves": true
+    },
+    {
+      "field": "form1[0].Page16_Certification[0].Certification_sf[0].Cert_Sign_sf[0].Date_Comb[0].Certification_Date_Fill[0]",
+      "label": "Certification — Date",
+      "value": "2026-06-15",
+      "source_path": "Encounter/enc-002-followup.period.start",
+      "verified": true,
+      "source_resolves": true
+    }
+  ]
+}
