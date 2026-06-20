@@ -2,7 +2,6 @@
 
 import { getGuidelineNudge } from "@/lib/mock-data/events";
 import { Card } from "@/components/ui/Card";
-import { AIBadge } from "@/components/ui/Badge";
 import { BookOpen, Info } from "lucide-react";
 
 interface GuidelineNudgeCardProps {
@@ -14,10 +13,7 @@ export function GuidelineNudgeCard({ patientId }: GuidelineNudgeCardProps) {
   if (!nudge) return null;
 
   return (
-    <Card
-      title="Guideline Support"
-      action={<AIBadge />}
-    >
+    <Card title="Guideline Support">
       <div className="rounded-md border border-border bg-border-subtle/50 p-3">
         <div className="mb-2 flex items-start gap-2">
           <BookOpen size={14} className="mt-0.5 shrink-0 text-accent" />

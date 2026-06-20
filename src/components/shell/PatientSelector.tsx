@@ -14,27 +14,27 @@ export function PatientSelector() {
     setSelectedPatient(id);
     const segment = pathname.includes("/visit")
       ? "visit"
-      : pathname.includes("/audit")
-        ? "audit"
+      : pathname.includes("/checkin")
+        ? "checkin"
         : "prep";
     router.push(`/patient/${id}/${segment}`);
   };
 
   return (
-    <div className="flex gap-2 overflow-x-auto pb-1">
+    <div className="flex gap-1.5 overflow-x-auto">
       {patients.map((p) => (
         <button
           key={p.id}
+          type="button"
           onClick={() => handleChange(p.id)}
           className={cn(
-            "shrink-0 rounded-md border px-3 py-1.5 text-xs transition-colors",
+            "shrink-0 rounded-lg px-3 py-1.5 text-xs transition-all",
             selectedPatientId === p.id
-              ? "border-accent bg-accent-subtle font-medium text-accent"
-              : "border-border bg-surface text-muted-foreground hover:border-accent/50"
+              ? "btn-accent font-medium"
+              : "glass-inset text-muted-foreground hover:text-foreground"
           )}
         >
           {p.name.split(" ")[0]} {p.name.split(" ")[1]?.[0]}.
-          <span className="ml-1 text-[10px] opacity-70">{p.primaryConditions[0]}</span>
         </button>
       ))}
     </div>

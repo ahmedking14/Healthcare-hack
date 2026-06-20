@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useAppStore } from "@/store/app-store";
 import { Card } from "@/components/ui/Card";
-import { AIBadge, Badge } from "@/components/ui/Badge";
+import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { Check, X, Pencil } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -29,7 +29,7 @@ export function AgendaPredictorCard({ patientId }: AgendaPredictorCardProps) {
   };
 
   return (
-    <Card title="Predicted Visit Agenda" action={<AIBadge />}>
+    <Card title="Predicted Visit Agenda">
       <p className="mb-3 text-xs text-muted">
         Confidence-ranked agenda items inferred from messages, labs, and chart history.
       </p>
@@ -39,11 +39,10 @@ export function AgendaPredictorCard({ patientId }: AgendaPredictorCardProps) {
           <div
             key={item.id}
             className={cn(
-              "rounded-md border p-3",
-              item.status === "accepted" && "border-accent/30 bg-accent-subtle/30",
-              item.status === "rejected" && "border-danger/20 bg-danger-subtle/20 opacity-60",
-              item.status === "edited" && "border-ai/30 bg-ai-subtle/30",
-              item.status === "suggested" && "border-border"
+              "glass-inset rounded-xl p-3",
+              item.status === "accepted" && "ring-1 ring-accent/25",
+              item.status === "rejected" && "opacity-60 ring-1 ring-danger/20",
+              item.status === "edited" && "ring-1 ring-accent/15",
             )}
           >
             <div className="flex items-start justify-between gap-2">

@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { AppShell } from "@/components/shell/AppShell";
 import { PatientSelector } from "@/components/shell/PatientSelector";
-import { WorkflowStepper } from "@/components/ui/WorkflowStepper";
 import { CoveringPhysicianBrief } from "@/components/continuity/CoveringPhysicianBrief";
 import { PatientCheckInPanel } from "@/components/prep/PatientCheckInPanel";
 import { Button } from "@/components/ui/Button";
@@ -30,16 +29,12 @@ export default function CheckInPage({ params }: { params: Promise<{ id: string }
   }
 
   return (
-    <AppShell patientId={id} visitStatus="Pre-Visit Check-in">
-      <div className="mx-auto max-w-3xl space-y-5 p-5">
+    <AppShell patientId={id} visitStatus="Check-in">
+      <div className="mx-auto max-w-5xl space-y-4 p-4 lg:p-5">
         <PatientSelector />
-        <WorkflowStepper patientId={id} />
-
-        <CoveringPhysicianBrief patientId={id} />
-
-        <PatientCheckInPanel patientId={id} />
-
-        <div className="flex justify-end pt-2">
+        <CoveringPhysicianBrief patientId={id} defaultOpen={false} />
+        <PatientCheckInPanel patientId={id} layout="horizontal" />
+        <div className="flex justify-end">
           <Link href={`/patient/${id}/prep`}>
             <Button variant="primary">
               Continue to prep

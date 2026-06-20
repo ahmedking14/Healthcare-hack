@@ -33,7 +33,7 @@ export function WorkflowStepper({ patientId }: WorkflowStepperProps) {
   const activeIndex = steps.findIndex((s) => s.key === activeKey);
 
   return (
-    <nav aria-label="Workflow progress" className="overflow-x-auto">
+    <nav aria-label="Workflow progress" className="glass-panel rounded-2xl px-3 py-2.5 overflow-x-auto">
       <ol className="flex min-w-max items-center gap-0">
         {steps.map((step, i) => {
           const href = typeof step.href === "function" ? step.href(patientId) : step.href;
@@ -46,20 +46,20 @@ export function WorkflowStepper({ patientId }: WorkflowStepperProps) {
               {i > 0 && (
                 <div
                   className={cn(
-                    "mx-1 h-px w-6 sm:w-10",
-                    isPast || isActive ? "bg-accent" : "bg-border"
+                    "mx-1.5 h-px w-6 sm:w-10",
+                    isPast || isActive ? "bg-accent/60" : "bg-border-subtle"
                   )}
                 />
               )}
               <Link
                 href={href}
                 className={cn(
-                  "flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-medium transition-colors",
+                  "flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-medium transition-all",
                   isActive
-                    ? "bg-accent text-accent-foreground shadow-sm"
+                    ? "btn-accent shadow-md"
                     : isPast
-                      ? "bg-accent-subtle text-accent hover:opacity-90"
-                      : "bg-surface text-muted-foreground hover:bg-border-subtle hover:text-foreground border border-border"
+                      ? "bg-accent-subtle text-accent"
+                      : "glass-inset text-muted-foreground hover:text-foreground"
                 )}
               >
                 <Icon size={13} />

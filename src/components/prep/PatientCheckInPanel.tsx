@@ -9,9 +9,10 @@ import { cn } from "@/lib/utils";
 
 interface PatientCheckInPanelProps {
   patientId: string;
+  layout?: "horizontal" | "vertical";
 }
 
-export function PatientCheckInPanel({ patientId }: PatientCheckInPanelProps) {
+export function PatientCheckInPanel({ patientId, layout = "horizontal" }: PatientCheckInPanelProps) {
   const { checkInItems, confirmCheckInItem } = useAppStore();
   const items = checkInItems.filter((i) => i.patientId === patientId);
   const confirmed = items.filter((i) => i.status === "confirmed").length;
@@ -38,40 +39,44 @@ export function PatientCheckInPanel({ patientId }: PatientCheckInPanelProps) {
       }
       variant="muted"
     >
-      {/* Patient voice simulation — distinct visual treatment (figure-ground) */}
-      <div className="mb-4 flex items-center gap-2 rounded-lg border border-ai/20 bg-ai-subtle/30 px-3 py-2">
-        <MessageSquare size={14} className="text-ai" />
+      <div className="mb-4 flex items-center gap-2 glass-inset rounded-xl border-accent/15 px-3 py-2">
+        <MessageSquare size={14} className="shrink-0 text-ai" />
         <p className="text-xs text-muted-foreground">
           Patient-confirmed agenda captured before arrival — feeds prep and visit workflow
         </p>
       </div>
 
-      <div className="space-y-3">
+      <div
+        className={cn(
+          layout === "horizontal"
+            ? "grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4"
+            : "space-y-3"
+        )}
+      >
         {items.map((item) => (
           <div
             key={item.id}
             className={cn(
-              "rounded-xl border p-4",
-              item.status === "confirmed"
-                ? "border-accent/20 bg-accent-subtle/15"
-                : "border-border bg-surface"
+              "glass-inset flex flex-col rounded-2xl p-3.5",
+              item.status === "confirmed" && "ring-1 ring-accent/20"
             )}
           >
-            <p className="text-xs font-medium text-muted">{item.question}</p>
-            <blockquote className="mt-2 border-l-2 border-accent pl-3 text-sm font-medium leading-relaxed">
+            <p className="text-xs font-medium leading-snug text-muted">{item.question}</p>
+            <blockquote className="mt-2 flex-1 border-l-2 border-accent pl-2.5 text-sm font-medium leading-snug">
               &ldquo;{item.patientResponse}&rdquo;
             </blockquote>
 
-            <div className="mt-3 flex items-center justify-between">
+            <div className="mt-3 pt-2 border-t border-border-subtle">
               {item.status === "confirmed" ? (
                 <span className="flex items-center gap-1 text-xs text-accent">
                   <CheckCircle2 size={13} />
-                  Reviewed by clinician
+                  Reviewed
                 </span>
               ) : (
                 <button
+                  type="button"
                   onClick={() => confirmCheckInItem(item.id)}
-                  className="flex items-center gap-1 rounded-md bg-accent px-2.5 py-1 text-xs font-medium text-accent-foreground hover:opacity-90"
+                  className="flex items-center gap-1 rounded-md bg-accent px-2 py-1 text-xs font-medium text-accent-foreground hover:opacity-90"
                 >
                   <Clock size={12} />
                   Mark reviewed

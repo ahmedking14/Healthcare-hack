@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+import { cn, glass } from "@/lib/utils";
 
 interface RegionProps {
   title: string;
@@ -10,27 +10,20 @@ interface RegionProps {
 }
 
 const variants = {
-  default: "border-border bg-surface",
-  highlight: "border-accent/25 bg-accent-subtle/20",
-  muted: "border-border-subtle bg-background",
+  default: glass.panel,
+  highlight: cn(glass.panel, "border-accent/25 ring-1 ring-accent/10"),
+  muted: cn(glass.panel, "opacity-95"),
 };
 
-/** Gestalt common region — groups related content in one bounded surface */
 export function Region({ title, subtitle, action, children, className, variant = "default" }: RegionProps) {
   return (
-    <section
-      className={cn(
-        "rounded-xl border shadow-sm",
-        variants[variant],
-        className
-      )}
-    >
+    <section className={cn(variants[variant], className)}>
       <header className="flex items-start justify-between gap-3 border-b border-border-subtle px-5 py-3.5">
-        <div>
+        <div className="min-w-0">
           <h2 className="text-sm font-semibold tracking-tight text-foreground">{title}</h2>
           {subtitle && <p className="mt-0.5 text-xs text-muted">{subtitle}</p>}
         </div>
-        {action}
+        {action && <div className="shrink-0">{action}</div>}
       </header>
       <div className="p-5">{children}</div>
     </section>

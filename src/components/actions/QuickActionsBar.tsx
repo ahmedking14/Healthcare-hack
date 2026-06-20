@@ -37,7 +37,7 @@ export function QuickActionsBar({ patientId, compact }: QuickActionsBarProps) {
 
   if (compact) {
     return (
-      <div className="flex flex-wrap gap-2">
+      <div className="glass-panel flex flex-wrap gap-2 rounded-2xl p-2">
         {actions.map((action) => {
           const done = isExecuted(action.type, action.executeLabel);
           const Icon = iconMap[action.type];
@@ -74,10 +74,10 @@ export function QuickActionsBar({ patientId, compact }: QuickActionsBarProps) {
               onClick={() => !done && handleExecute(action)}
               disabled={done}
               className={cn(
-                "group flex flex-col items-start rounded-xl border p-4 text-left transition-all",
+                "group flex flex-col items-start rounded-2xl p-4 text-left transition-all",
                 done
-                  ? "border-accent/30 bg-accent-subtle/40 cursor-default"
-                  : "border-border bg-surface hover:border-accent/40 hover:shadow-md",
+                  ? "glass-inset ring-1 ring-accent/30 cursor-default"
+                  : "glass-panel hover:ring-1 hover:ring-accent/25 hover:shadow-lg",
                 flash === action.type && "ring-2 ring-accent"
               )}
             >

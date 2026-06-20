@@ -3,7 +3,7 @@
 import { useAppStore } from "@/store/app-store";
 import { getPrepPacket } from "@/lib/mock-data/events";
 import { Card } from "@/components/ui/Card";
-import { AIBadge, Badge } from "@/components/ui/Badge";
+import { Badge } from "@/components/ui/Badge";
 import { AlertTriangle } from "lucide-react";
 
 interface PrepPacketPanelProps {
@@ -15,7 +15,7 @@ export function PrepPacketPanel({ patientId }: PrepPacketPanelProps) {
   if (!packet) return null;
 
   return (
-    <Card title="Pre-Visit Packet" action={<AIBadge />}>
+    <Card title="Pre-Visit Packet">
       <div className="space-y-4">
         <Section title="Key Diagnoses">
           <div className="flex flex-wrap gap-1.5">

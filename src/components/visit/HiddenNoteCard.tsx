@@ -2,7 +2,7 @@
 
 import { useAppStore } from "@/store/app-store";
 import { Card } from "@/components/ui/Card";
-import { AIBadge, Badge } from "@/components/ui/Badge";
+import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { Eye, FileText } from "lucide-react";
 
@@ -20,10 +20,7 @@ export function HiddenNoteCard({ patientId }: HiddenNoteCardProps) {
     <Card
       title="Buried Specialist Note"
       action={
-        <div className="flex items-center gap-1.5">
-          <AIBadge />
-          {!note.revealed && <Badge variant="warning">Hidden</Badge>}
-        </div>
+        !note.revealed ? <Badge variant="warning">Hidden</Badge> : <Badge variant="success">Revealed</Badge>
       }
     >
       {!note.revealed ? (

@@ -2,7 +2,7 @@
 
 import { useAppStore } from "@/store/app-store";
 import { formatDateTime } from "@/lib/utils";
-import { Badge, AIBadge } from "@/components/ui/Badge";
+import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { SignOffChecklist } from "@/components/audit/SignOffChecklist";
 import { ReplayModal } from "@/components/audit/ReplayModal";
@@ -16,7 +16,7 @@ interface AuditRailProps {
 
 export function AuditRail({ patientId }: AuditRailProps) {
   const { auditEvents, setReplayEvent, replayEventId } = useAppStore();
-  const [expanded, setExpanded] = useState(true);
+  const [expanded, setExpanded] = useState(false);
 
   const events = patientId
     ? auditEvents.filter((e) => e.patientId === patientId)
@@ -46,7 +46,6 @@ export function AuditRail({ patientId }: AuditRailProps) {
             <h2 className="text-sm font-semibold">Trust Panel</h2>
             <p className="text-xs text-muted">Audit trail & sign-off</p>
           </div>
-          <AIBadge />
         </div>
       </div>
 
@@ -74,12 +73,11 @@ export function AuditRail({ patientId }: AuditRailProps) {
             events.map((event) => (
               <div
                 key={event.id}
-                className="rounded-md border border-border bg-surface p-3"
+                className="glass-inset rounded-xl p-3"
               >
                 <div className="mb-1.5 flex items-start justify-between gap-2">
                   <div className="flex flex-wrap gap-1">
                     <Badge variant="default">{eventTypeLabel[event.eventType] ?? event.eventType}</Badge>
-                    {event.actorType === "ai" && <AIBadge />}
                     {event.signOffRequired && event.signOffStatus === "pending" && (
                       <Badge variant="warning">Needs review</Badge>
                     )}

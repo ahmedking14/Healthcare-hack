@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+import { cn, glass } from "@/lib/utils";
 
 interface CardProps {
   children: React.ReactNode;
@@ -10,9 +10,9 @@ interface CardProps {
 
 export function Card({ children, className, title, action, noPadding }: CardProps) {
   return (
-    <div className={cn("rounded-lg border border-border bg-surface", className)}>
+    <div className={cn(glass.card, className)}>
       {(title || action) && (
-        <div className="flex items-center justify-between border-b border-border-subtle px-4 py-3">
+        <div className="flex items-center justify-between border-b border-border-subtle px-4 py-3.5">
           {title && <h3 className="text-sm font-semibold text-foreground">{title}</h3>}
           {action}
         </div>

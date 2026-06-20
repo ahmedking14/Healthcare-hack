@@ -181,6 +181,10 @@ export interface SignOffItem {
   label: string;
   status: SignOffStatus;
   required: boolean;
+  overview: string;
+  sourceInputs: string[];
+  aiSummary: string;
+  confidence?: number;
 }
 
 export interface PriorityResult {

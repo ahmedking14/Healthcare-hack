@@ -3,7 +3,7 @@
 import { useAppStore } from "@/store/app-store";
 import { formatDateTime } from "@/lib/utils";
 import { Card } from "@/components/ui/Card";
-import { AIBadge, Badge } from "@/components/ui/Badge";
+import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { RotateCcw } from "lucide-react";
 
@@ -45,7 +45,6 @@ export function AuditDiffList({ patientId }: AuditDiffListProps) {
               <div className="flex items-start justify-between gap-3">
                 <div className="flex flex-wrap items-center gap-1.5">
                   <Badge>{eventTypeLabel[event.eventType] ?? event.eventType}</Badge>
-                  {event.actorType === "ai" && <AIBadge />}
                   {event.signOffStatus === "rejected" && <Badge variant="danger">Rejected</Badge>}
                   {event.signOffStatus === "approved" && event.signOffRequired && (
                     <Badge variant="success">Signed off</Badge>

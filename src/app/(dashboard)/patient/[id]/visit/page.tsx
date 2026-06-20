@@ -2,7 +2,7 @@
 
 import { AppShell } from "@/components/shell/AppShell";
 import { PatientSelector } from "@/components/shell/PatientSelector";
-import { WorkflowStepper } from "@/components/ui/WorkflowStepper";
+import { NeedsAttentionBar } from "@/components/shell/NeedsAttentionBar";
 import { CoveringPhysicianBrief } from "@/components/continuity/CoveringPhysicianBrief";
 import { StoryRibbon } from "@/components/visit/StoryRibbon";
 import { EventDetailDrawer } from "@/components/visit/EventDetailDrawer";
@@ -11,7 +11,7 @@ import { GuidelineNudgeCard } from "@/components/visit/GuidelineNudgeCard";
 import { WhatMattersNowCard } from "@/components/visit/WhatMattersNowCard";
 import { QuickActionsBar } from "@/components/actions/QuickActionsBar";
 import { CarePlanActionsPanel } from "@/components/actions/CarePlanActionsPanel";
-import { Region } from "@/components/ui/Region";
+import { Card } from "@/components/ui/Card";
 import { getPatient } from "@/lib/mock-data/patients";
 import { useAppStore } from "@/store/app-store";
 import { use, useEffect } from "react";
@@ -19,8 +19,7 @@ import { use, useEffect } from "react";
 export default function VisitPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
   const patient = getPatient(id);
-  const { setSelectedPatient, getPendingCarePlanCount } = useAppStore();
-  const pendingActions = getPendingCarePlanCount(id);
+  const { setSelectedPatient } = useAppStore();
 
   useEffect(() => {
     setSelectedPatient(id);
@@ -35,34 +34,31 @@ export default function VisitPage({ params }: { params: Promise<{ id: string }> 
   }
 
   return (
-    <AppShell patientId={id} visitStatus="In Progress">
-      <div className="space-y-5 p-5">
+    <AppShell patientId={id} visitStatus="In visit">
+      <div className="mx-auto max-w-5xl space-y-4 p-4 lg:p-5">
         <PatientSelector />
-        <WorkflowStepper patientId={id} />
+        <NeedsAttentionBar patientId={id} />
 
-        <CoveringPhysicianBrief patientId={id} />
+        <WhatMattersNowCard patientId={id} />
 
-        <Region title="Patient Story — Last 12 Months" subtitle="Continuity timeline — click any event for context">
-          <StoryRibbon patientId={id} />
-        </Region>
+        <CoveringPhysicianBrief patientId={id} defaultOpen={false} />
+
+        <Card title="Timeline" noPadding>
+          <div className="px-4 py-3">
+            <StoryRibbon patientId={id} />
+          </div>
+        </Card>
 
         <EventDetailDrawer />
 
-        <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
-          <WhatMattersNowCard patientId={id} />
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
           <HiddenNoteCard patientId={id} />
           <GuidelineNudgeCard patientId={id} />
         </div>
 
-        <QuickActionsBar patientId={id} />
+        <QuickActionsBar patientId={id} compact />
 
         <CarePlanActionsPanel patientId={id} />
-
-        {pendingActions > 0 && (
-          <p className="text-center text-xs text-warning">
-            {pendingActions} care plan {pendingActions === 1 ? "action needs" : "actions need"} your approval
-          </p>
-        )}
       </div>
     </AppShell>
   );

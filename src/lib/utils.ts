@@ -2,6 +2,14 @@ export function cn(...inputs: (string | undefined | null | false)[]) {
   return inputs.filter(Boolean).join(" ");
 }
 
+/** Shared glass surface classes */
+export const glass = {
+  panel: "glass-panel rounded-2xl",
+  panelStrong: "glass-panel-strong rounded-2xl",
+  inset: "glass-inset rounded-xl",
+  card: "glass-panel rounded-xl",
+} as const;
+
 export function formatDate(iso: string): string {
   return new Date(iso).toLocaleDateString("en-US", {
     month: "short",

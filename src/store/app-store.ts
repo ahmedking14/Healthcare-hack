@@ -21,6 +21,7 @@ import { inboxItems as seedInbox } from "@/lib/mock-data/inbox";
 import { prepAgendaItems, prepChecklists, hiddenNotes } from "@/lib/mock-data/events";
 import { seedAuditEvents, seedSignOffItems } from "@/lib/mock-data/audit-seed";
 import { carePlanActions as seedCarePlan, patientCheckInItems as seedCheckIn } from "@/lib/mock-data/care-plan";
+import { applyTheme, storeTheme, type Theme } from "@/lib/theme";
 
 interface InboxFilters {
   priority: string;
@@ -32,7 +33,7 @@ interface InboxFilters {
 
 interface AppState {
   role: UserRole;
-  theme: "light" | "dark";
+  theme: Theme;
   auditRailOpen: boolean;
   selectedPatientId: string | null;
   activeEventId: string | null;
@@ -87,8 +88,8 @@ function createAuditEntry(
 
 export const useAppStore = create<AppState>((set, get) => ({
   role: "clinician",
-  theme: "light",
-  auditRailOpen: true,
+  theme: "dark",
+  auditRailOpen: false,
   selectedPatientId: "pat-001",
   activeEventId: null,
   replayEventId: null,
@@ -107,10 +108,9 @@ export const useAppStore = create<AppState>((set, get) => ({
   setRole: (role) => set({ role }),
   toggleTheme: () =>
     set((s) => {
-      const next = s.theme === "light" ? "dark" : "light";
-      if (typeof document !== "undefined") {
-        document.documentElement.classList.toggle("dark", next === "dark");
-      }
+      const next: Theme = s.theme === "light" ? "dark" : "light";
+      storeTheme(next);
+      applyTheme(next);
       return { theme: next };
     }),
   setAuditRailOpen: (open) => set({ auditRailOpen: open }),

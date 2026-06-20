@@ -7,22 +7,22 @@ interface BadgeProps {
 }
 
 const variants = {
-  default: "bg-border-subtle text-muted-foreground",
-  urgent: "bg-danger-subtle text-danger font-semibold",
-  today: "bg-warning-subtle text-warning font-semibold",
-  routine: "bg-accent-subtle text-accent",
-  fyi: "bg-border-subtle text-muted",
-  ai: "bg-ai-subtle text-ai",
-  warning: "bg-warning-subtle text-warning",
-  success: "bg-accent-subtle text-accent",
-  danger: "bg-danger-subtle text-danger",
+  default: "glass-inset text-muted-foreground",
+  urgent: "bg-danger-subtle text-danger border border-danger/25 font-semibold",
+  today: "bg-warning-subtle text-warning border border-warning/25 font-semibold",
+  routine: "bg-accent-subtle text-accent border border-accent/20",
+  fyi: "glass-inset text-muted",
+  ai: "bg-ai-subtle text-ai border border-ai/20",
+  warning: "bg-warning-subtle text-warning border border-warning/25",
+  success: "bg-accent-subtle text-accent border border-accent/25",
+  danger: "bg-danger-subtle text-danger border border-danger/25",
 };
 
 export function Badge({ children, variant = "default", className }: BadgeProps) {
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-xs font-medium",
+        "inline-flex items-center gap-1 rounded-lg px-2 py-0.5 text-xs font-medium backdrop-blur-sm",
         variants[variant],
         className
       )}
@@ -40,15 +40,4 @@ export function PriorityBadge({ priority }: { priority: string }) {
     FYI: "fyi",
   };
   return <Badge variant={map[priority] ?? "default"}>{priority}</Badge>;
-}
-
-export function AIBadge() {
-  return (
-    <Badge variant="ai">
-      <svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" className="opacity-80">
-        <path d="M5 0L6.18 3.82 10 5 6.18 6.18 5 10 3.82 6.18 0 5 3.82 3.82z" />
-      </svg>
-      AI
-    </Badge>
-  );
 }

@@ -2,118 +2,84 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import {
-  Inbox,
-  ClipboardList,
-  Stethoscope,
-  ShieldCheck,
-  Sun,
-  Moon,
-  UserCircle,
-  MessageSquare,
-} from "lucide-react";
+import { Inbox, ClipboardList, Stethoscope, Sun, Moon, UserCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useAppStore } from "@/store/app-store";
-import { Badge } from "@/components/ui/Badge";
 
+/** Unified nav — inbox + single patient workflow (no separate check-in/audit tabs) */
 export function SidebarNav() {
   const pathname = usePathname();
   const { role, setRole, theme, toggleTheme, getPendingSignOffCount, getPendingCarePlanCount, selectedPatientId } = useAppStore();
   const patientId = selectedPatientId ?? "pat-001";
-  const pendingCarePlan = getPendingCarePlanCount(patientId);
+  const pending = getPendingSignOffCount(patientId) + getPendingCarePlanCount(patientId);
 
   const navItems = [
-    { href: "/inbox", label: "Inbox", icon: Inbox },
-    { href: `/patient/${patientId}/checkin`, label: "Check-in", icon: MessageSquare },
-    { href: `/patient/${patientId}/prep`, label: "Prep", icon: ClipboardList },
-    { href: `/patient/${patientId}/visit`, label: "Visit", icon: Stethoscope },
-    { href: `/patient/${patientId}/audit`, label: "Audit", icon: ShieldCheck },
+    { href: "/inbox", label: "Inbox", icon: Inbox, match: () => pathname === "/inbox" },
+    { href: `/patient/${patientId}/prep`, label: "Prep", icon: ClipboardList, match: () => pathname.includes("/prep") || pathname.includes("/checkin") },
+    { href: `/patient/${patientId}/visit`, label: "Visit", icon: Stethoscope, match: () => pathname.includes("/visit") },
   ];
-  const pendingCount = getPendingSignOffCount();
 
   return (
-    <aside className="flex h-full w-56 shrink-0 flex-col border-r border-border bg-sidebar">
-      <div className="border-b border-border px-4 py-4">
-        <div className="flex items-center gap-2">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent text-accent-foreground">
-            <Stethoscope size={16} />
-          </div>
-          <div>
-            <p className="text-sm font-semibold leading-tight">Continuity Inbox</p>
-            <p className="text-[10px] text-muted">Primary Care</p>
-          </div>
+    <aside className="glass-sidebar relative z-10 flex h-full w-[4.5rem] shrink-0 flex-col items-center lg:w-52 lg:items-stretch">
+      <div className="flex w-full flex-col items-center border-b border-border-subtle px-2 py-4 lg:items-start lg:px-4">
+        <div className="btn-accent flex h-9 w-9 items-center justify-center rounded-xl shadow-lg">
+          <Stethoscope size={16} />
         </div>
+        <p className="mt-2 hidden text-sm font-semibold lg:block">Continuity Inbox</p>
       </div>
 
-      <nav className="flex-1 space-y-0.5 p-3">
-        {navItems.map(({ href, label, icon: Icon }) => {
-          const isActive =
-            label === "Inbox"
-              ? pathname === "/inbox"
-              : label === "Check-in"
-                ? pathname.includes("/checkin")
-                : label === "Prep"
-                  ? pathname.includes("/prep")
-                  : label === "Visit"
-                    ? pathname.includes("/visit")
-                    : label === "Audit"
-                      ? pathname.includes("/audit")
-                      : pathname === href;
-
+      <nav className="flex w-full flex-1 flex-col items-center gap-1 p-2 lg:items-stretch lg:p-3">
+        {navItems.map(({ href, label, icon: Icon, match }) => {
+          const isActive = match();
           return (
             <Link
               key={label}
               href={href}
+              title={label}
               className={cn(
-                "flex items-center gap-2.5 rounded-md px-3 py-2 text-sm transition-colors",
+                "relative flex w-full items-center justify-center gap-2.5 rounded-xl py-2.5 text-sm transition-all lg:justify-start lg:px-3",
                 isActive
-                  ? "bg-accent-subtle font-medium text-accent"
-                  : "text-muted-foreground hover:bg-border-subtle hover:text-foreground"
+                  ? "btn-accent font-semibold shadow-md"
+                  : "text-muted-foreground hover:glass-inset hover:text-foreground"
               )}
             >
-              <Icon size={16} />
-              {label}
-              {label === "Visit" && pendingCarePlan > 0 && (
-                <Badge variant="warning" className="ml-auto">
-                  {pendingCarePlan}
-                </Badge>
-              )}
-              {label === "Audit" && pendingCount > 0 && (
-                <Badge variant="warning" className="ml-auto">
-                  {pendingCount}
-                </Badge>
+              <Icon size={18} className="shrink-0" />
+              <span className="hidden lg:inline">{label}</span>
+              {isActive && pending > 0 && label === "Visit" && (
+                <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-warning text-[9px] font-bold text-foreground lg:static lg:ml-auto lg:h-auto lg:w-auto lg:rounded-lg lg:bg-warning-subtle lg:px-1.5 lg:py-0.5 lg:text-xs">
+                  {pending}
+                </span>
               )}
             </Link>
           );
         })}
       </nav>
 
-      <div className="space-y-3 border-t border-border p-3">
-        <div className="rounded-md border border-border bg-surface p-2.5">
-          <div className="flex items-center gap-2">
-            <UserCircle size={20} className="text-muted" />
-            <div className="flex-1 min-w-0">
-              <p className="truncate text-xs font-medium">Dr. Sarah Chen</p>
-              <select
-                value={role}
-                onChange={(e) => setRole(e.target.value as "clinician" | "support" | "lead")}
-                className="mt-0.5 w-full bg-transparent text-[10px] text-muted outline-none"
-              >
-                <option value="clinician">Clinician</option>
-                <option value="support">Support Staff</option>
-                <option value="lead">Clinical Lead</option>
-              </select>
-            </div>
-          </div>
+      <div className="w-full space-y-1 border-t border-border-subtle p-2 lg:p-3">
+        <div className="hidden lg:block glass-inset rounded-xl p-2.5">
+          <p className="truncate text-xs font-medium">Dr. Sarah Chen</p>
+          <select
+            value={role}
+            onChange={(e) => setRole(e.target.value as "clinician" | "support" | "lead")}
+            className="mt-0.5 w-full bg-transparent text-[10px] text-muted outline-none"
+          >
+            <option value="clinician">Clinician</option>
+            <option value="support">Support Staff</option>
+            <option value="lead">Clinical Lead</option>
+          </select>
         </div>
-
         <button
+          type="button"
           onClick={toggleTheme}
-          className="flex w-full items-center gap-2 rounded-md px-3 py-2 text-sm text-muted-foreground hover:bg-border-subtle hover:text-foreground"
+          className="flex w-full items-center justify-center gap-2 rounded-xl py-2.5 text-muted-foreground hover:glass-inset lg:justify-start lg:px-3"
+          title="Toggle theme"
         >
           {theme === "light" ? <Moon size={16} /> : <Sun size={16} />}
-          {theme === "light" ? "Dark mode" : "Light mode"}
+          <span className="hidden text-sm lg:inline">{theme === "light" ? "Dark" : "Light"}</span>
         </button>
+        <div className="flex justify-center lg:hidden">
+          <UserCircle size={20} className="text-muted" />
+        </div>
       </div>
     </aside>
   );

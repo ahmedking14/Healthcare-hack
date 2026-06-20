@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useAppStore } from "@/store/app-store";
 import { Region } from "@/components/ui/Region";
-import { AIBadge, Badge } from "@/components/ui/Badge";
+import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { Check, X, FlaskConical, ArrowRightLeft, CalendarClock, Pill, ClipboardCheck } from "lucide-react";
 import type { CarePlanActionType } from "@/types";
@@ -51,14 +51,11 @@ export function CarePlanActionsPanel({ patientId }: CarePlanActionsPanelProps) {
       title="Care Plan Actions"
       subtitle="AI-generated follow-up from visit — approve to queue, reject to override"
       action={
-        <div className="flex items-center gap-2">
-          <AIBadge />
-          {pending > 0 ? (
-            <Badge variant="warning">{pending} pending</Badge>
-          ) : (
-            <Badge variant="success">{approved} approved</Badge>
-          )}
-        </div>
+        pending > 0 ? (
+          <Badge variant="warning">{pending} pending</Badge>
+        ) : (
+          <Badge variant="success">{approved} approved</Badge>
+        )
       }
     >
       <div id="care-plan" className="space-y-3">
@@ -75,10 +72,10 @@ export function CarePlanActionsPanel({ patientId }: CarePlanActionsPanelProps) {
               <article
                 key={item.id}
                 className={cn(
-                  "rounded-xl border p-4 transition-colors",
-                  isPending && "border-border bg-surface",
-                  isApproved && "border-accent/25 bg-accent-subtle/25",
-                  isRejected && "border-danger/20 bg-danger-subtle/15 opacity-75"
+                  "glass-inset rounded-2xl p-4 transition-colors",
+                  isPending && "",
+                  isApproved && "ring-1 ring-accent/25",
+                  isRejected && "opacity-75 ring-1 ring-danger/20",
                 )}
               >
                 {/* Decision unit: type + label + source grouped (proximity) */}

@@ -11,7 +11,7 @@ export function FilterTray() {
   const statuses = ["all", "new", "delegated", "snoozed", "resolved", "converted"];
 
   return (
-    <div className="rounded-lg border border-border bg-surface p-3">
+    <div className="glass-panel rounded-2xl p-3">
       <div className="flex flex-wrap items-center gap-3">
         <FilterSelect
           label="Priority"
@@ -67,8 +67,8 @@ function FilterSelect({
         value={value}
         onChange={(e) => onChange(e.target.value)}
         className={cn(
-          "rounded-md border border-border bg-background px-2 py-1 text-xs outline-none",
-          "focus:border-accent"
+          "glass-inset rounded-lg px-2 py-1.5 text-xs outline-none",
+          "focus:ring-1 focus:ring-accent/40"
         )}
       >
         {options.map((opt, i) => (

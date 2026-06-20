@@ -3,24 +3,21 @@
 import Link from "next/link";
 import { AppShell } from "@/components/shell/AppShell";
 import { PatientSelector } from "@/components/shell/PatientSelector";
-import { WorkflowStepper } from "@/components/ui/WorkflowStepper";
+import { NeedsAttentionBar } from "@/components/shell/NeedsAttentionBar";
 import { CoveringPhysicianBrief } from "@/components/continuity/CoveringPhysicianBrief";
 import { AgendaPredictorCard } from "@/components/prep/AgendaPredictorCard";
 import { PrepPacketPanel } from "@/components/prep/PrepPacketPanel";
 import { StaffChecklistPanel } from "@/components/prep/StaffChecklistPanel";
 import { PatientCheckInPanel } from "@/components/prep/PatientCheckInPanel";
-import { QuickActionsBar } from "@/components/actions/QuickActionsBar";
 import { Button } from "@/components/ui/Button";
 import { useAppStore } from "@/store/app-store";
 import { getPatient } from "@/lib/mock-data/patients";
-import { getPrepPacket } from "@/lib/mock-data/events";
 import { ArrowRight, Lock } from "lucide-react";
 import { use, useEffect } from "react";
 
 export default function PrepPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
   const patient = getPatient(id);
-  const packet = getPrepPacket(id);
   const { canCompletePrep, setSelectedPatient } = useAppStore();
   const canProceed = canCompletePrep(id);
 
@@ -37,35 +34,28 @@ export default function PrepPage({ params }: { params: Promise<{ id: string }> }
   }
 
   return (
-    <AppShell patientId={id} visitStatus="Pre-Visit Prep">
-      <div className="space-y-5 p-5">
+    <AppShell patientId={id} visitStatus="Prep">
+      <div className="mx-auto max-w-5xl space-y-4 p-4 lg:p-5">
         <PatientSelector />
-        <WorkflowStepper patientId={id} />
+        <NeedsAttentionBar patientId={id} />
+        <CoveringPhysicianBrief patientId={id} defaultOpen={false} />
 
-        <CoveringPhysicianBrief patientId={id} />
+        <PatientCheckInPanel patientId={id} layout="horizontal" />
 
-        <QuickActionsBar patientId={id} compact />
-
-        <div className="grid grid-cols-1 gap-5 xl:grid-cols-5">
-          <div className="space-y-5 xl:col-span-3">
-            <AgendaPredictorCard patientId={id} />
-            <StaffChecklistPanel patientId={id} />
-          </div>
-          <div className="space-y-5 xl:col-span-2">
-            <PrepPacketPanel patientId={id} />
-            <PatientCheckInPanel patientId={id} />
-          </div>
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+          <AgendaPredictorCard patientId={id} />
+          <PrepPacketPanel patientId={id} />
         </div>
 
-        <div className="sticky bottom-0 flex items-center justify-between rounded-xl border border-border bg-surface/95 px-5 py-3 backdrop-blur-sm">
-          <p className="text-xs text-muted">
-            {packet?.careGaps.length ?? 0} care gaps · {packet?.missingItems.length ?? 0} missing items
-          </p>
+        <StaffChecklistPanel patientId={id} />
+
+        <div className="sticky bottom-2 flex items-center justify-between glass-panel-strong rounded-2xl px-4 py-3">
+          <p className="text-xs text-muted">Review sign-offs in trust panel →</p>
           <Link href={`/patient/${id}/visit`}>
             <Button variant="primary" disabled={!canProceed} title={!canProceed ? "Complete sign-offs in trust panel" : undefined}>
               {canProceed ? (
                 <>
-                  Enter visit
+                  Start visit
                   <ArrowRight size={14} />
                 </>
               ) : (
