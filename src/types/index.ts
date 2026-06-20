@@ -18,7 +18,8 @@ export type AuditEventType =
   | "care_plan_suggested"
   | "care_plan_decision"
   | "mock_action_executed"
-  | "checkin_received";
+  | "checkin_received"
+  | "form_decision";
 
 export type CarePlanActionType = "referral" | "lab" | "follow_up" | "medication" | "screening";
 export type CarePlanStatus = "suggested" | "approved" | "rejected" | "executed";
@@ -218,6 +219,25 @@ export interface PatientCheckInItem {
   patientResponse: string;
   status: CheckInItemStatus;
   submittedAt: string;
+}
+
+export type FormStatus = "pending_review" | "approved" | "rejected" | "submitted";
+
+export interface FilledForm {
+  id: string;
+  patientId: string;
+  formCode: string;
+  title: string;
+  issuer: string;
+  sourceUrl: string;
+  blankPdf: string;
+  filledPdf: string;
+  triggerContext: string;
+  status: FormStatus;
+  rejectReason?: string;
+  fieldCount: number;
+  verifiedCount: number;
+  unverifiedCount: number;
 }
 
 export interface CoveringBrief {

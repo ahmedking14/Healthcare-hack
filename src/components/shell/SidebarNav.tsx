@@ -2,21 +2,23 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Inbox, ClipboardList, Stethoscope, Sun, Moon, UserCircle } from "lucide-react";
+import { Inbox, ClipboardList, Stethoscope, FileText, Sun, Moon, UserCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useAppStore } from "@/store/app-store";
 
 /** Unified nav — inbox + single patient workflow (no separate check-in/audit tabs) */
 export function SidebarNav() {
   const pathname = usePathname();
-  const { role, setRole, theme, toggleTheme, getPendingSignOffCount, getPendingCarePlanCount, selectedPatientId } = useAppStore();
+  const { role, setRole, theme, toggleTheme, getPendingSignOffCount, getPendingCarePlanCount, getPendingFormsCount, selectedPatientId } = useAppStore();
   const patientId = selectedPatientId ?? "pat-001";
   const pending = getPendingSignOffCount(patientId) + getPendingCarePlanCount(patientId);
+  const pendingForms = getPendingFormsCount(patientId);
 
   const navItems = [
-    { href: "/inbox", label: "Inbox", icon: Inbox, match: () => pathname === "/inbox" },
-    { href: `/patient/${patientId}/prep`, label: "Prep", icon: ClipboardList, match: () => pathname.includes("/prep") || pathname.includes("/checkin") },
-    { href: `/patient/${patientId}/visit`, label: "Visit", icon: Stethoscope, match: () => pathname.includes("/visit") },
+    { href: "/inbox", label: "Inbox", icon: Inbox, match: () => pathname === "/inbox", badge: 0 },
+    { href: `/patient/${patientId}/prep`, label: "Prep", icon: ClipboardList, match: () => pathname.includes("/prep") || pathname.includes("/checkin"), badge: 0 },
+    { href: `/patient/${patientId}/visit`, label: "Visit", icon: Stethoscope, match: () => pathname.includes("/visit"), badge: pending },
+    { href: `/patient/${patientId}/forms`, label: "Forms", icon: FileText, match: () => pathname.includes("/forms"), badge: pendingForms },
   ];
 
   return (
@@ -25,11 +27,11 @@ export function SidebarNav() {
         <div className="btn-accent flex h-9 w-9 items-center justify-center rounded-xl shadow-lg">
           <Stethoscope size={16} />
         </div>
-        <p className="mt-2 hidden text-sm font-semibold lg:block">Continuity Inbox</p>
+        <p className="mt-2 hidden text-sm font-semibold lg:block">Ad-Hoc</p>
       </div>
 
       <nav className="flex w-full flex-1 flex-col items-center gap-1 p-2 lg:items-stretch lg:p-3">
-        {navItems.map(({ href, label, icon: Icon, match }) => {
+        {navItems.map(({ href, label, icon: Icon, match, badge }) => {
           const isActive = match();
           return (
             <Link
@@ -45,9 +47,9 @@ export function SidebarNav() {
             >
               <Icon size={18} className="shrink-0" />
               <span className="hidden lg:inline">{label}</span>
-              {isActive && pending > 0 && label === "Visit" && (
+              {badge > 0 && (
                 <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-warning text-[9px] font-bold text-foreground lg:static lg:ml-auto lg:h-auto lg:w-auto lg:rounded-lg lg:bg-warning-subtle lg:px-1.5 lg:py-0.5 lg:text-xs">
-                  {pending}
+                  {badge}
                 </span>
               )}
             </Link>

@@ -14,9 +14,11 @@ export function PatientSelector() {
     setSelectedPatient(id);
     const segment = pathname.includes("/visit")
       ? "visit"
-      : pathname.includes("/checkin")
-        ? "checkin"
-        : "prep";
+      : pathname.includes("/forms")
+        ? "forms"
+        : pathname.includes("/checkin")
+          ? "checkin"
+          : "prep";
     router.push(`/patient/${id}/${segment}`);
   };
 

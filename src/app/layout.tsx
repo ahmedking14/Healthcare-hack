@@ -11,7 +11,7 @@ const ibmPlex = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Continuity Inbox — AI Clinical Workflow",
+  title: "Ad-Hoc — AI Clinical Workflow",
   description: "Smart inbox prioritization, pre-visit prep, and in-visit continuity with transparent AI audit trails.",
 };
 
